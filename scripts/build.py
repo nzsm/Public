@@ -65,7 +65,12 @@ from build_https import via_socks5 as _v5, via_http as _vh  # noqa: E402
 _TLS_POOL = concurrent.futures.ThreadPoolExecutor(max_workers=max(CONC, 64))
 
 
+SKIP_TLS = os.environ.get("SKIP_TLS", "0") == "1"
+
+
 def https_probe(ip, port):
+    if SKIP_TLS:          # 主流水线只要 80 端口的广度，https 交给 build_https.py
+        return False
     for fn in (_v5, _vh):
         try:
             if fn(ip, port):
