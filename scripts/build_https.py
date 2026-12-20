@@ -182,6 +182,85 @@ def via_http(ip, port):
             pass
 
 
+# ---- 域名级验收：光能连 checkip 不够，必须能真的打开目标站 ----
+VERIFY_HOSTS = ["www.douyin.com", "www.taobao.com", "www.qq.com"]
+
+
+def _tls_get(sock, host, path="/"):
+    ctx = ssl.create_default_context()
+    ts = ctx.wrap_socket(sock, server_hostname=host)
+    ts.settimeout(T)
+    try:
+        ts.sendall(f"GET {path} HTTP/1.1\r\nHost: {host}\r\nUser-Agent: {UA}\r\nConnection: close\r\n\r\n".encode())
+        data = b""
+        while b"\r\n\r\n" not in data and len(data) < 1200:
+            c = ts.recv(512)
+            if not c:
+                break
+            data += c
+    finally:
+        try:
+            ts.close()
+        except Exception:
+            pass
+    line = data.split(b"\r\n")[0].decode("latin1", "ignore")
+    for code in ("200", "301", "302", "403"):
+        if f" {code}" in line:
+            return True
+    return False
+
+
+def _socks_connect(ip, port, host):
+    s = socket.create_connection((ip, port), T)
+    s.settimeout(T)
+    s.sendall(b"\x05\x01\x00")
+    if s.recv(2) != b"\x05\x00":
+        s.close(); return None
+    s.sendall(b"\x05\x01\x00\x03" + bytes([len(host)]) + host.encode() + (443).to_bytes(2, "big"))
+    h = s.recv(4)
+    if len(h) < 4 or h[1] != 0:
+        s.close(); return None
+    if h[3] == 1:          # 必须把 BND.ADDR/PORT 排干净，否则这些字节会喂进 TLS
+        s.recv(6)
+    elif h[3] == 3:
+        n = s.recv(1)[0]
+        s.recv(n + 2)
+    else:
+        s.recv(18)
+    return s
+
+
+def domain_ok(node, host):
+    ip, port, kind = node["server"], node["port"], node["type"]
+    try:
+        if kind == "socks5":
+            s = _socks_connect(ip, port, host)
+            if not s:
+                return False
+            try:
+                return _tls_get(s, host)
+            finally:
+                s.close()
+        else:
+            s = socket.create_connection((ip, port), T)
+            s.settimeout(T)
+            try:
+                s.sendall(f"CONNECT {host}:443 HTTP/1.1\r\nHost: {host}:443\r\nUser-Agent: {UA}\r\n\r\n".encode())
+                buf = b""
+                while b"\r\n\r\n" not in buf and len(buf) < 4096:
+                    c = s.recv(1024)
+                    if not c:
+                        break
+                    buf += c
+                if b" 200" not in buf.split(b"\r\n")[0]:
+                    return False
+                return _tls_get(s, host)
+            finally:
+                s.close()
+    except Exception:
+        return False
+
+
 def probe(job):
     ip, port = job
     for fn in (via_socks5, via_http):
@@ -231,6 +310,13 @@ def main():
                 if r["exit"] == local_ip:      # 假节点：出口就是自己
                     continue
                 if not in_cn(nets, r["exit"]):  # 出口必须落在国内段，挡掉境外出口
+                    continue
+                passed = 0
+                for host in VERIFY_HOSTS:
+                    if domain_ok(r, host):
+                        passed += 1
+                if passed < 2:                  # 至少能真的打开 2 个目标站，否则不要
+                    print(f"  - {r['server']}:{r['port']} 域名验收只过 {passed}/3，丢掉", flush=True)
                     continue
                 got.append(r)
                 print(f"  ✓ {r['type']:<6} {r['server']}:{r['port']} → 出口 {r['exit']}", flush=True)
