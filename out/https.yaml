@@ -1,6 +1,6 @@
-# 自动生成 · 2026-12-20 09:29:17 UTC
-# https 专用版：18 个节点，全部通过 SSL 握手 + https 回显，出口在中国境内
-# 这份配置里没有 DST-PORT,443,DIRECT，六类站点的 https 真的走节点
+# 自动生成 · 2026-12-20 09:46:40 UTC
+# https 专用版：10 个节点，全部通过 SSL 握手 + https 回显，出口在中国境内
+# 只有两个组：进口后只需点「出口」→「自动」，别的都不用碰
 # 由 cn-proxy-auto 定时任务生成，请勿手工修改
 mixed-port: 7890
 allow-lan: false
@@ -14,56 +14,39 @@ dns:
     - 223.5.5.5
     - 119.29.29.29
 proxies:
+  - name: "A-电信-socks5-180-105-8989"
+    type: socks5
+    server: 180.105.87.52
+    port: 8989
+    udp: true
   - name: "A-电信-socks5-49-87-8989"
     type: socks5
     server: 49.87.198.238
     port: 8989
     udp: true
-  - name: "A-联通-socks5-140-207-10080"
-    type: socks5
-    server: 140.207.114.166
-    port: 10080
+  - name: "A-联通-http-111-192-8888"
+    type: http
+    server: 111.192.213.227
+    port: 8888
     udp: true
-  - name: "B-电信-socks5-120-133-44234"
-    type: socks5
-    server: 120.133.82.62
-    port: 44234
+    skip-cert-verify: true
+  - name: "A-联通-http-123-139-8118"
+    type: http
+    server: 123.139.36.11
+    port: 8118
     udp: true
-  - name: "B-联通-socks5-120-133-44030"
+    skip-cert-verify: true
+  - name: "B-电信-socks5-222-184-8989"
     type: socks5
-    server: 120.133.82.62
-    port: 44030
+    server: 222.184.87.149
+    port: 8989
     udp: true
-  - name: "B-联通-socks5-120-133-44014"
-    type: socks5
-    server: 120.133.82.62
-    port: 44014
+  - name: "B-联通-http-123-112-9000"
+    type: http
+    server: 123.112.214.167
+    port: 9000
     udp: true
-  - name: "B-联通-socks5-120-133-44017"
-    type: socks5
-    server: 120.133.82.62
-    port: 44017
-    udp: true
-  - name: "B-移动-socks5-120-133-44008"
-    type: socks5
-    server: 120.133.82.62
-    port: 44008
-    udp: true
-  - name: "B-移动-socks5-120-133-44082"
-    type: socks5
-    server: 120.133.82.62
-    port: 44082
-    udp: true
-  - name: "B-移动-socks5-120-133-44020"
-    type: socks5
-    server: 120.133.82.62
-    port: 44020
-    udp: true
-  - name: "B-移动-socks5-221-176-1080"
-    type: socks5
-    server: 221.176.85.228
-    port: 1080
-    udp: true
+    skip-cert-verify: true
   - name: "B-电信-http-113-118-9000"
     type: http
     server: 113.118.159.127
@@ -76,40 +59,16 @@ proxies:
     port: 8080
     udp: true
     skip-cert-verify: true
+  - name: "B-电信-http-59-36-5004"
+    type: http
+    server: 59.36.172.219
+    port: 5004
+    udp: true
+    skip-cert-verify: true
   - name: "B-联通-http-111-196-8888"
     type: http
     server: 111.196.26.36
     port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "B-联通-http-114-244-8888"
-    type: http
-    server: 114.244.213.240
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "B-联通-http-218-60-80"
-    type: http
-    server: 218.60.0.214
-    port: 80
-    udp: true
-    skip-cert-verify: true
-  - name: "B-其他-http-118-31-80"
-    type: http
-    server: 118.31.1.154
-    port: 80
-    udp: true
-    skip-cert-verify: true
-  - name: "B-其他-http-180-125-8118"
-    type: http
-    server: 180.125.216.109
-    port: 8118
-    udp: true
-    skip-cert-verify: true
-  - name: "B-其他-http-8-140-3128"
-    type: http
-    server: 8.140.104.98
-    port: 3128
     udp: true
     skip-cert-verify: true
 proxy-groups:
@@ -119,229 +78,76 @@ proxy-groups:
     interval: 60
     tolerance: 50
     proxies:
+      - "A-电信-socks5-180-105-8989"
       - "A-电信-socks5-49-87-8989"
-      - "A-联通-socks5-140-207-10080"
-      - "B-电信-socks5-120-133-44234"
-      - "B-联通-socks5-120-133-44030"
-      - "B-联通-socks5-120-133-44014"
-      - "B-联通-socks5-120-133-44017"
-      - "B-移动-socks5-120-133-44008"
-      - "B-移动-socks5-120-133-44082"
-      - "B-移动-socks5-120-133-44020"
-      - "B-移动-socks5-221-176-1080"
+      - "A-联通-http-111-192-8888"
+      - "A-联通-http-123-139-8118"
+      - "B-电信-socks5-222-184-8989"
+      - "B-联通-http-123-112-9000"
       - "B-电信-http-113-118-9000"
       - "B-电信-http-58-214-8080"
+      - "B-电信-http-59-36-5004"
       - "B-联通-http-111-196-8888"
-      - "B-联通-http-114-244-8888"
-      - "B-联通-http-218-60-80"
-      - "B-其他-http-118-31-80"
-      - "B-其他-http-180-125-8118"
-      - "B-其他-http-8-140-3128"
+      - DIRECT
   - name: "出口"
     type: select
     proxies:
       - "自动"
-      - "抖音出口"
-      - "阿里出口"
-      - "腾讯出口"
-      - "360出口"
-      - "百度出口"
-      - "豆包出口"
-      - DIRECT
-  - name: "抖音出口"
-    type: fallback
-    url: "https://www.baidu.com/"
-    interval: 60
-    tolerance: 100
-    proxies:
+      - "A-电信-socks5-180-105-8989"
       - "A-电信-socks5-49-87-8989"
-      - "A-联通-socks5-140-207-10080"
-      - "B-电信-socks5-120-133-44234"
-      - "B-联通-socks5-120-133-44030"
-      - "B-联通-socks5-120-133-44014"
-      - "B-联通-socks5-120-133-44017"
-      - "B-移动-socks5-120-133-44008"
-      - "B-移动-socks5-120-133-44082"
-      - "B-移动-socks5-120-133-44020"
-      - "B-移动-socks5-221-176-1080"
+      - "A-联通-http-111-192-8888"
+      - "A-联通-http-123-139-8118"
+      - "B-电信-socks5-222-184-8989"
+      - "B-联通-http-123-112-9000"
       - "B-电信-http-113-118-9000"
       - "B-电信-http-58-214-8080"
+      - "B-电信-http-59-36-5004"
       - "B-联通-http-111-196-8888"
-      - "B-联通-http-114-244-8888"
-      - "B-联通-http-218-60-80"
-      - "B-其他-http-118-31-80"
-      - "B-其他-http-180-125-8118"
-      - "B-其他-http-8-140-3128"
-      - DIRECT
-  - name: "阿里出口"
-    type: fallback
-    url: "https://www.baidu.com/"
-    interval: 60
-    tolerance: 100
-    proxies:
-      - "A-电信-socks5-49-87-8989"
-      - "A-联通-socks5-140-207-10080"
-      - "B-电信-socks5-120-133-44234"
-      - "B-联通-socks5-120-133-44030"
-      - "B-联通-socks5-120-133-44014"
-      - "B-联通-socks5-120-133-44017"
-      - "B-移动-socks5-120-133-44008"
-      - "B-移动-socks5-120-133-44082"
-      - "B-移动-socks5-120-133-44020"
-      - "B-移动-socks5-221-176-1080"
-      - "B-电信-http-113-118-9000"
-      - "B-电信-http-58-214-8080"
-      - "B-联通-http-111-196-8888"
-      - "B-联通-http-114-244-8888"
-      - "B-联通-http-218-60-80"
-      - "B-其他-http-118-31-80"
-      - "B-其他-http-180-125-8118"
-      - "B-其他-http-8-140-3128"
-      - DIRECT
-  - name: "腾讯出口"
-    type: fallback
-    url: "https://www.baidu.com/"
-    interval: 60
-    tolerance: 100
-    proxies:
-      - "A-电信-socks5-49-87-8989"
-      - "A-联通-socks5-140-207-10080"
-      - "B-电信-socks5-120-133-44234"
-      - "B-联通-socks5-120-133-44030"
-      - "B-联通-socks5-120-133-44014"
-      - "B-联通-socks5-120-133-44017"
-      - "B-移动-socks5-120-133-44008"
-      - "B-移动-socks5-120-133-44082"
-      - "B-移动-socks5-120-133-44020"
-      - "B-移动-socks5-221-176-1080"
-      - "B-电信-http-113-118-9000"
-      - "B-电信-http-58-214-8080"
-      - "B-联通-http-111-196-8888"
-      - "B-联通-http-114-244-8888"
-      - "B-联通-http-218-60-80"
-      - "B-其他-http-118-31-80"
-      - "B-其他-http-180-125-8118"
-      - "B-其他-http-8-140-3128"
-      - DIRECT
-  - name: "360出口"
-    type: fallback
-    url: "https://www.baidu.com/"
-    interval: 60
-    tolerance: 100
-    proxies:
-      - "A-电信-socks5-49-87-8989"
-      - "A-联通-socks5-140-207-10080"
-      - "B-电信-socks5-120-133-44234"
-      - "B-联通-socks5-120-133-44030"
-      - "B-联通-socks5-120-133-44014"
-      - "B-联通-socks5-120-133-44017"
-      - "B-移动-socks5-120-133-44008"
-      - "B-移动-socks5-120-133-44082"
-      - "B-移动-socks5-120-133-44020"
-      - "B-移动-socks5-221-176-1080"
-      - "B-电信-http-113-118-9000"
-      - "B-电信-http-58-214-8080"
-      - "B-联通-http-111-196-8888"
-      - "B-联通-http-114-244-8888"
-      - "B-联通-http-218-60-80"
-      - "B-其他-http-118-31-80"
-      - "B-其他-http-180-125-8118"
-      - "B-其他-http-8-140-3128"
-      - DIRECT
-  - name: "百度出口"
-    type: fallback
-    url: "https://www.baidu.com/"
-    interval: 60
-    tolerance: 100
-    proxies:
-      - "A-电信-socks5-49-87-8989"
-      - "A-联通-socks5-140-207-10080"
-      - "B-电信-socks5-120-133-44234"
-      - "B-联通-socks5-120-133-44030"
-      - "B-联通-socks5-120-133-44014"
-      - "B-联通-socks5-120-133-44017"
-      - "B-移动-socks5-120-133-44008"
-      - "B-移动-socks5-120-133-44082"
-      - "B-移动-socks5-120-133-44020"
-      - "B-移动-socks5-221-176-1080"
-      - "B-电信-http-113-118-9000"
-      - "B-电信-http-58-214-8080"
-      - "B-联通-http-111-196-8888"
-      - "B-联通-http-114-244-8888"
-      - "B-联通-http-218-60-80"
-      - "B-其他-http-118-31-80"
-      - "B-其他-http-180-125-8118"
-      - "B-其他-http-8-140-3128"
-      - DIRECT
-  - name: "豆包出口"
-    type: fallback
-    url: "https://www.baidu.com/"
-    interval: 60
-    tolerance: 100
-    proxies:
-      - "A-电信-socks5-49-87-8989"
-      - "A-联通-socks5-140-207-10080"
-      - "B-电信-socks5-120-133-44234"
-      - "B-联通-socks5-120-133-44030"
-      - "B-联通-socks5-120-133-44014"
-      - "B-联通-socks5-120-133-44017"
-      - "B-移动-socks5-120-133-44008"
-      - "B-移动-socks5-120-133-44082"
-      - "B-移动-socks5-120-133-44020"
-      - "B-移动-socks5-221-176-1080"
-      - "B-电信-http-113-118-9000"
-      - "B-电信-http-58-214-8080"
-      - "B-联通-http-111-196-8888"
-      - "B-联通-http-114-244-8888"
-      - "B-联通-http-218-60-80"
-      - "B-其他-http-118-31-80"
-      - "B-其他-http-180-125-8118"
-      - "B-其他-http-8-140-3128"
       - DIRECT
 rules:
   - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
   - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
   - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
-  - DOMAIN-SUFFIX,checkip.amazonaws.com,出口
-  - DOMAIN-SUFFIX,ipinfo.io,出口
-  - DOMAIN-SUFFIX,ip-api.com,出口
-  - DOMAIN-SUFFIX,icanhazip.com,出口
-  - DOMAIN-SUFFIX,ip.sb,出口
-  - DOMAIN-SUFFIX,myip.ipip.net,出口
-  - DOMAIN-SUFFIX,cip.cc,出口
-  - DOMAIN-SUFFIX,ipip.net,出口
-  - DOMAIN-SUFFIX,douyin.com,抖音出口
-  - DOMAIN-SUFFIX,iesdouyin.com,抖音出口
-  - DOMAIN-SUFFIX,amemv.com,抖音出口
-  - DOMAIN-SUFFIX,snssdk.com,抖音出口
-  - DOMAIN-SUFFIX,douyinpic.com,抖音出口
-  - DOMAIN-SUFFIX,douyinstatic.com,抖音出口
-  - DOMAIN-SUFFIX,taobao.com,阿里出口
-  - DOMAIN-SUFFIX,tmall.com,阿里出口
-  - DOMAIN-SUFFIX,alicdn.com,阿里出口
-  - DOMAIN-SUFFIX,alipay.com,阿里出口
-  - DOMAIN-SUFFIX,aliyun.com,阿里出口
-  - DOMAIN-SUFFIX,aliyuncs.com,阿里出口
-  - DOMAIN-SUFFIX,tbcdn.cn,阿里出口
-  - DOMAIN-SUFFIX,qq.com,腾讯出口
-  - DOMAIN-SUFFIX,tencent.com,腾讯出口
-  - DOMAIN-SUFFIX,myqcloud.com,腾讯出口
-  - DOMAIN-SUFFIX,gtimg.com,腾讯出口
-  - DOMAIN-SUFFIX,qpic.cn,腾讯出口
-  - DOMAIN-SUFFIX,weixin.com,腾讯出口
-  - DOMAIN-SUFFIX,360.cn,360出口
-  - DOMAIN-SUFFIX,so.com,360出口
-  - DOMAIN-SUFFIX,qhimg.com,360出口
-  - DOMAIN-SUFFIX,qhres.com,360出口
-  - DOMAIN-SUFFIX,360safe.com,360出口
-  - DOMAIN-SUFFIX,baidu.com,百度出口
-  - DOMAIN-SUFFIX,bdstatic.com,百度出口
-  - DOMAIN-SUFFIX,bdimg.com,百度出口
-  - DOMAIN-SUFFIX,baidupcs.com,百度出口
-  - DOMAIN-SUFFIX,bcebos.com,百度出口
-  - DOMAIN-SUFFIX,doubao.com,豆包出口
-  - DOMAIN-SUFFIX,doubaocdn.com,豆包出口
-  - DOMAIN-SUFFIX,volces.com,豆包出口
-  - DOMAIN-SUFFIX,volcengine.com,豆包出口
+  - DOMAIN-SUFFIX,checkip.amazonaws.com,自动
+  - DOMAIN-SUFFIX,ipinfo.io,自动
+  - DOMAIN-SUFFIX,ip-api.com,自动
+  - DOMAIN-SUFFIX,icanhazip.com,自动
+  - DOMAIN-SUFFIX,ip.sb,自动
+  - DOMAIN-SUFFIX,myip.ipip.net,自动
+  - DOMAIN-SUFFIX,cip.cc,自动
+  - DOMAIN-SUFFIX,ipip.net,自动
+  - DOMAIN-SUFFIX,douyin.com,自动
+  - DOMAIN-SUFFIX,iesdouyin.com,自动
+  - DOMAIN-SUFFIX,amemv.com,自动
+  - DOMAIN-SUFFIX,snssdk.com,自动
+  - DOMAIN-SUFFIX,douyinpic.com,自动
+  - DOMAIN-SUFFIX,douyinstatic.com,自动
+  - DOMAIN-SUFFIX,taobao.com,自动
+  - DOMAIN-SUFFIX,tmall.com,自动
+  - DOMAIN-SUFFIX,alicdn.com,自动
+  - DOMAIN-SUFFIX,alipay.com,自动
+  - DOMAIN-SUFFIX,aliyun.com,自动
+  - DOMAIN-SUFFIX,aliyuncs.com,自动
+  - DOMAIN-SUFFIX,tbcdn.cn,自动
+  - DOMAIN-SUFFIX,qq.com,自动
+  - DOMAIN-SUFFIX,tencent.com,自动
+  - DOMAIN-SUFFIX,myqcloud.com,自动
+  - DOMAIN-SUFFIX,gtimg.com,自动
+  - DOMAIN-SUFFIX,qpic.cn,自动
+  - DOMAIN-SUFFIX,weixin.com,自动
+  - DOMAIN-SUFFIX,360.cn,自动
+  - DOMAIN-SUFFIX,so.com,自动
+  - DOMAIN-SUFFIX,qhimg.com,自动
+  - DOMAIN-SUFFIX,qhres.com,自动
+  - DOMAIN-SUFFIX,360safe.com,自动
+  - DOMAIN-SUFFIX,baidu.com,自动
+  - DOMAIN-SUFFIX,bdstatic.com,自动
+  - DOMAIN-SUFFIX,bdimg.com,自动
+  - DOMAIN-SUFFIX,baidupcs.com,自动
+  - DOMAIN-SUFFIX,bcebos.com,自动
+  - DOMAIN-SUFFIX,doubao.com,自动
+  - DOMAIN-SUFFIX,doubaocdn.com,自动
+  - DOMAIN-SUFFIX,volces.com,自动
+  - DOMAIN-SUFFIX,volcengine.com,自动
   - MATCH,DIRECT
