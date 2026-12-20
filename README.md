@@ -76,3 +76,15 @@ out/stats.json                   本轮统计
 out/history.log                  历史（看 IP 有没有掉）
 docs/                            备用说明
 ```
+
+
+## 两份订阅（2026-12-20 起）
+
+| 用途 | 地址 | 说明 |
+|---|---|---|
+| 80 端口广度池 | `out/clash.yaml` | 节点多，但 443 直连；页面 https 不走代理 |
+| **https 真可用池** | `out/https.yaml` | 只放通过 SSL 握手 + https 回显、出口在国内的节点；六类站点 https 真走代理 |
+
+`out/https.yaml` 由 `scripts/build_https.py` 生成，每 3 小时刷新一次。
+免费公开节点掉线是按分钟的，所以这份是"每一轮的快照"；六组用同一顺序 + DIRECT 兜底，
+某个节点掉线时会自动往后跳，全挂就退回直连（不会把你卡死在打不开的状态）。
