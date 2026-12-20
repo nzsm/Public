@@ -56,6 +56,22 @@ OUT_DIR = os.environ.get("OUT_DIR", "out")
 PROBE_HOST = "checkip.amazonaws.com"
 TLS_HOST = "www.baidu.com"
 
+# 复用 build_https.py 里已经实测可行的阻塞式探测（原先的 tls_ok 用 StreamReader
+# 调 wrap_socket，必然抛异常 → https 永远判成 False，这是历史 https=0 的根因）
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from build_https import via_socks5 as _v5, via_http as _vh  # noqa: E402
+
+
+def https_probe(ip, port):
+    for fn in (_v5, _vh):
+        try:
+            if fn(ip, port):
+                return True
+        except Exception:
+            pass
+    return False
+
+
 
 def http_get(url, timeout=30):
     import urllib.request
@@ -182,7 +198,7 @@ def parse_candidates(texts):
 async def tls_ok(r, w):
     ctx = ssl.create_default_context()
     try:
-        tr = await asyncio.wait_for(ctx.wrap_socket(r, server_hostname=TLS_HOST, ssl_handshake_timeout=T), T)
+        tr = await asyncio.wait_for(ctx.wrap_socket(r, server_hostname=TLS_HOST), T)
     except Exception:
         return False
     try:
@@ -219,7 +235,7 @@ async def probe_socks5(ip, port):
             elif h[3] == 3:
                 n = await r.readexactly(1); await r.readexactly(n[0] + 2)
             else: await r.readexactly(18)
-            https = await tls_ok(r, w)
+            https = await asyncio.get_running_loop().run_in_executor(None, https_probe, ip, port)
         w.close()
         # 2) 出口 IP
         r, w = await asyncio.wait_for(asyncio.open_connection(ip, port), T)
@@ -257,7 +273,7 @@ async def probe_http(ip, port):
                 l = await asyncio.wait_for(r.readline(), T)
                 if l in (b"\r\n", b"\n", b""):
                     break
-            https = await tls_ok(r, w)
+            https = await asyncio.get_running_loop().run_in_executor(None, https_probe, ip, port)
         w.close()
     except Exception:
         https = False
