@@ -349,9 +349,9 @@ def write_yaml(nodes, local_ip, secs):
     L.append("  - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve")
     L.append("  - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve")
     L.append("  - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve")
-    L.append(f"  - DOMAIN-SUFFIX,{ECHO_HOST},出口")
-    L.append("  - DOMAIN-SUFFIX,ipinfo.io,出口")
-    L.append("  - DOMAIN-SUFFIX,ip-api.com,出口")
+    for echo in (ECHO_HOST, "ipinfo.io", "ip-api.com", "icanhazip.com",
+                 "ip.sb", "myip.ipip.net", "cip.cc", "ipip.net"):
+        L.append(f"  - DOMAIN-SUFFIX,{echo},出口")
     for c in CATS:
         for d in CAT_DOMAINS[c]:
             L.append(f"  - DOMAIN-SUFFIX,{d},{c}出口")
