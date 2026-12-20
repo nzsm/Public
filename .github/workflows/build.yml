@@ -26,9 +26,9 @@ jobs:
 
       - name: 抓取 + 验活 + 生成配置
         env:
-          LIMIT: '3000'        # 每轮最多测 3000 个候选，够用且省时间
-          CONCURRENCY: '300'
-          TIMEOUT: '8'
+          LIMIT: '8000'        # 每轮最多测 8000 个候选（公开仓库 Actions 不计费，放开抓）
+          CONCURRENCY: '500'
+          TIMEOUT: '6'
           ONLY_HTTPS: '0'      # 免费池基本没有 https 节点，改成 1 会得到空列表
         run: python3 scripts/build.py
 
