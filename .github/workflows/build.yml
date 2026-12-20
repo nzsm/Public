@@ -2,8 +2,8 @@ name: build-cn-proxy
 
 on:
   schedule:
-    # 每小时 17 分跑一次（UTC）。GitHub 定时任务可能延迟几分钟，属正常
-    - cron: '17 */6 * * *'
+    # 每 3 小时跑一次（UTC 0:17/3:17/6:17…；北京时间 8:17/11:17/14:17/17:17/20:17/23:17/次日 2:17/5:17）
+    - cron: '17 */3 * * *'
   workflow_dispatch:        # 也可以在网页上手动点一下立即跑
 
 permissions:
