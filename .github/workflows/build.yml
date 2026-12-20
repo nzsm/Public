@@ -24,15 +24,6 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 抓取 + 验活 + 生成配置
-        env:
-          LIMIT: '8000'        # 每轮最多测 8000 个候选（公开仓库 Actions 不计费，放开抓）
-          CONCURRENCY: '500'
-          TIMEOUT: '6'
-          ONLY_HTTPS: '0'
-          SKIP_TLS: '1'       # 主流水线不做 443 探测（交由 build_https.py），省一半时间
-        run: python3 scripts/build.py
-
       - name: 跑 https 专用流水线（443 真验活版）
         env:
           CONCURRENCY: '200'
@@ -61,8 +52,6 @@ jobs:
       - name: 记录历史（方便看 IP 掉没掉）
         run: |
           mkdir -p out
-          echo "$(date -u +%FT%TZ) $(cat out/stats.json)" >> out/history.log
-          tail -n 200 out/history.log > out/history.tmp && mv out/history.tmp out/history.log
           echo "$(date -u +%FT%TZ) $(cat out/https-stats.json)" >> out/https-history.log
                     echo "$(date -u +%FT%TZ) $(cat out/teluni-stats.json)" >> out/teluni-history.log
           tail -n 200 out/teluni-history.log > out/teluni-history.tmp && mv out/teluni-history.tmp out/teluni-history.log
