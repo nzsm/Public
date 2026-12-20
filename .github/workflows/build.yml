@@ -32,11 +32,20 @@ jobs:
           ONLY_HTTPS: '0'      # 免费池基本没有 https 节点，改成 1 会得到空列表
         run: python3 scripts/build.py
 
+      - name: 跑 https 专用流水线（443 真验活版）
+        env:
+          CONCURRENCY: '200'
+          TIMEOUT: '6'
+          SEED_V4: '39.106.165.196:1080'
+        run: python3 scripts/build_https.py
+
       - name: 记录历史（方便看 IP 掉没掉）
         run: |
           mkdir -p out
           echo "$(date -u +%FT%TZ) $(cat out/stats.json)" >> out/history.log
           tail -n 200 out/history.log > out/history.tmp && mv out/history.tmp out/history.log
+          echo "$(date -u +%FT%TZ) $(cat out/https-stats.json)" >> out/https-history.log
+          tail -n 200 out/https-history.log > out/https-history.tmp && mv out/https-history.tmp out/https-history.log
 
       - name: 提交回仓库
         run: |
