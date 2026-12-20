@@ -1,0 +1,573 @@
+# 自动生成 · 2026-12-20 08:06:45 UTC
+# https 专用版：37 个节点，全部通过 SSL 握手 + https 回显，出口在中国境内
+# 这份配置里没有 DST-PORT,443,DIRECT，六类站点的 https 真的走节点
+# 由 cn-proxy-auto 定时任务生成，请勿手工修改
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+dns:
+  enable: true
+  ipv6: false
+  nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+proxies:
+  - name: "电信-socks5-120-133-44031"
+    type: socks5
+    server: 120.133.82.62
+    port: 44031
+    udp: true
+  - name: "电信-socks5-120-133-44229"
+    type: socks5
+    server: 120.133.82.62
+    port: 44229
+    udp: true
+  - name: "电信-socks5-120-133-44238"
+    type: socks5
+    server: 120.133.82.62
+    port: 44238
+    udp: true
+  - name: "电信-socks5-120-133-44172"
+    type: socks5
+    server: 120.133.82.62
+    port: 44172
+    udp: true
+  - name: "电信-socks5-120-133-44178"
+    type: socks5
+    server: 120.133.82.62
+    port: 44178
+    udp: true
+  - name: "电信-socks5-120-133-44164"
+    type: socks5
+    server: 120.133.82.62
+    port: 44164
+    udp: true
+  - name: "电信-socks5-120-133-44052"
+    type: socks5
+    server: 120.133.82.62
+    port: 44052
+    udp: true
+  - name: "联通-socks5-120-133-44202"
+    type: socks5
+    server: 120.133.82.62
+    port: 44202
+    udp: true
+  - name: "联通-socks5-120-133-44161"
+    type: socks5
+    server: 120.133.82.62
+    port: 44161
+    udp: true
+  - name: "联通-socks5-120-133-44181"
+    type: socks5
+    server: 120.133.82.62
+    port: 44181
+    udp: true
+  - name: "联通-socks5-120-133-44250"
+    type: socks5
+    server: 120.133.82.62
+    port: 44250
+    udp: true
+  - name: "联通-socks5-120-133-44236"
+    type: socks5
+    server: 120.133.82.62
+    port: 44236
+    udp: true
+  - name: "联通-socks5-120-133-44006"
+    type: socks5
+    server: 120.133.82.62
+    port: 44006
+    udp: true
+  - name: "联通-socks5-120-133-44151"
+    type: socks5
+    server: 120.133.82.62
+    port: 44151
+    udp: true
+  - name: "联通-socks5-120-133-44204"
+    type: socks5
+    server: 120.133.82.62
+    port: 44204
+    udp: true
+  - name: "联通-socks5-58-19-1080"
+    type: socks5
+    server: 58.19.233.15
+    port: 1080
+    udp: true
+  - name: "移动-socks5-120-133-44218"
+    type: socks5
+    server: 120.133.82.62
+    port: 44218
+    udp: true
+  - name: "移动-socks5-120-133-44036"
+    type: socks5
+    server: 120.133.82.62
+    port: 44036
+    udp: true
+  - name: "移动-socks5-120-133-44143"
+    type: socks5
+    server: 120.133.82.62
+    port: 44143
+    udp: true
+  - name: "移动-socks5-120-133-44005"
+    type: socks5
+    server: 120.133.82.62
+    port: 44005
+    udp: true
+  - name: "移动-socks5-120-133-44021"
+    type: socks5
+    server: 120.133.82.62
+    port: 44021
+    udp: true
+  - name: "移动-socks5-221-176-1080"
+    type: socks5
+    server: 221.176.85.238
+    port: 1080
+    udp: true
+  - name: "移动-socks5-221-176-1080x"
+    type: socks5
+    server: 221.176.85.236
+    port: 1080
+    udp: true
+  - name: "移动-socks5-120-133-44131"
+    type: socks5
+    server: 120.133.82.62
+    port: 44131
+    udp: true
+  - name: "其他-socks5-39-106-1080"
+    type: socks5
+    server: 39.106.165.196
+    port: 1080
+    udp: true
+  - name: "其他-socks5-58-48-7302"
+    type: socks5
+    server: 58.48.84.30
+    port: 7302
+    udp: true
+  - name: "电信-http-113-118-9000"
+    type: http
+    server: 113.118.159.127
+    port: 9000
+    udp: true
+    skip-cert-verify: true
+  - name: "电信-http-58-214-8080"
+    type: http
+    server: 58.214.243.92
+    port: 8080
+    udp: true
+    skip-cert-verify: true
+  - name: "电信-http-59-36-21133"
+    type: http
+    server: 59.36.239.108
+    port: 21133
+    udp: true
+    skip-cert-verify: true
+  - name: "电信-http-61-155-3128"
+    type: http
+    server: 61.155.3.26
+    port: 3128
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-http-111-201-8888"
+    type: http
+    server: 111.201.101.131
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-http-124-128-8090"
+    type: http
+    server: 124.128.149.84
+    port: 8090
+    udp: true
+    skip-cert-verify: true
+  - name: "其他-http-113-46-2388"
+    type: http
+    server: 113.46.227.104
+    port: 2388
+    udp: true
+    skip-cert-verify: true
+  - name: "其他-http-39-106-8080"
+    type: http
+    server: 39.106.165.196
+    port: 8080
+    udp: true
+    skip-cert-verify: true
+  - name: "其他-http-39-106-8080x"
+    type: http
+    server: 39.106.170.168
+    port: 8080
+    udp: true
+    skip-cert-verify: true
+  - name: "其他-http-47-103-8080"
+    type: http
+    server: 47.103.30.64
+    port: 8080
+    udp: true
+    skip-cert-verify: true
+  - name: "其他-http-8-148-21056"
+    type: http
+    server: 8.148.23.173
+    port: 21056
+    udp: true
+    skip-cert-verify: true
+proxy-groups:
+  - name: "自动"
+    type: fallback
+    url: "https://douyin.com/"
+    interval: 120
+    tolerance: 50
+    proxies:
+      - "电信-socks5-120-133-44031"
+      - "电信-socks5-120-133-44229"
+      - "电信-socks5-120-133-44238"
+      - "电信-socks5-120-133-44172"
+      - "电信-socks5-120-133-44178"
+      - "电信-socks5-120-133-44164"
+      - "电信-socks5-120-133-44052"
+      - "联通-socks5-120-133-44202"
+      - "联通-socks5-120-133-44161"
+      - "联通-socks5-120-133-44181"
+      - "联通-socks5-120-133-44250"
+      - "联通-socks5-120-133-44236"
+      - "联通-socks5-120-133-44006"
+      - "联通-socks5-120-133-44151"
+      - "联通-socks5-120-133-44204"
+      - "联通-socks5-58-19-1080"
+      - "移动-socks5-120-133-44218"
+      - "移动-socks5-120-133-44036"
+      - "移动-socks5-120-133-44143"
+      - "移动-socks5-120-133-44005"
+      - "移动-socks5-120-133-44021"
+      - "移动-socks5-221-176-1080"
+      - "移动-socks5-221-176-1080x"
+      - "移动-socks5-120-133-44131"
+      - "其他-socks5-39-106-1080"
+      - "其他-socks5-58-48-7302"
+      - "电信-http-113-118-9000"
+      - "电信-http-58-214-8080"
+      - "电信-http-59-36-21133"
+      - "电信-http-61-155-3128"
+      - "联通-http-111-201-8888"
+      - "联通-http-124-128-8090"
+      - "其他-http-113-46-2388"
+      - "其他-http-39-106-8080"
+      - "其他-http-39-106-8080x"
+      - "其他-http-47-103-8080"
+      - "其他-http-8-148-21056"
+  - name: "出口"
+    type: select
+    proxies:
+      - "自动"
+      - "抖音出口"
+      - "阿里出口"
+      - "腾讯出口"
+      - "360出口"
+      - "百度出口"
+      - "豆包出口"
+      - DIRECT
+  - name: "抖音出口"
+    type: fallback
+    url: "https://douyin.com/"
+    interval: 120
+    tolerance: 100
+    proxies:
+      - "电信-socks5-120-133-44031"
+      - "电信-socks5-120-133-44229"
+      - "电信-socks5-120-133-44238"
+      - "电信-socks5-120-133-44172"
+      - "电信-socks5-120-133-44178"
+      - "电信-socks5-120-133-44164"
+      - "电信-socks5-120-133-44052"
+      - "联通-socks5-120-133-44202"
+      - "联通-socks5-120-133-44161"
+      - "联通-socks5-120-133-44181"
+      - "联通-socks5-120-133-44250"
+      - "联通-socks5-120-133-44236"
+      - "联通-socks5-120-133-44006"
+      - "联通-socks5-120-133-44151"
+      - "联通-socks5-120-133-44204"
+      - "联通-socks5-58-19-1080"
+      - "移动-socks5-120-133-44218"
+      - "移动-socks5-120-133-44036"
+      - "移动-socks5-120-133-44143"
+      - "移动-socks5-120-133-44005"
+      - "移动-socks5-120-133-44021"
+      - "移动-socks5-221-176-1080"
+      - "移动-socks5-221-176-1080x"
+      - "移动-socks5-120-133-44131"
+      - "其他-socks5-39-106-1080"
+      - "其他-socks5-58-48-7302"
+      - "电信-http-113-118-9000"
+      - "电信-http-58-214-8080"
+      - "电信-http-59-36-21133"
+      - "电信-http-61-155-3128"
+      - "联通-http-111-201-8888"
+      - "联通-http-124-128-8090"
+      - "其他-http-113-46-2388"
+      - "其他-http-39-106-8080"
+      - "其他-http-39-106-8080x"
+      - "其他-http-47-103-8080"
+      - "其他-http-8-148-21056"
+      - DIRECT
+  - name: "阿里出口"
+    type: fallback
+    url: "https://taobao.com/"
+    interval: 120
+    tolerance: 100
+    proxies:
+      - "电信-socks5-120-133-44031"
+      - "电信-socks5-120-133-44229"
+      - "电信-socks5-120-133-44238"
+      - "电信-socks5-120-133-44172"
+      - "电信-socks5-120-133-44178"
+      - "电信-socks5-120-133-44164"
+      - "电信-socks5-120-133-44052"
+      - "联通-socks5-120-133-44202"
+      - "联通-socks5-120-133-44161"
+      - "联通-socks5-120-133-44181"
+      - "联通-socks5-120-133-44250"
+      - "联通-socks5-120-133-44236"
+      - "联通-socks5-120-133-44006"
+      - "联通-socks5-120-133-44151"
+      - "联通-socks5-120-133-44204"
+      - "联通-socks5-58-19-1080"
+      - "移动-socks5-120-133-44218"
+      - "移动-socks5-120-133-44036"
+      - "移动-socks5-120-133-44143"
+      - "移动-socks5-120-133-44005"
+      - "移动-socks5-120-133-44021"
+      - "移动-socks5-221-176-1080"
+      - "移动-socks5-221-176-1080x"
+      - "移动-socks5-120-133-44131"
+      - "其他-socks5-39-106-1080"
+      - "其他-socks5-58-48-7302"
+      - "电信-http-113-118-9000"
+      - "电信-http-58-214-8080"
+      - "电信-http-59-36-21133"
+      - "电信-http-61-155-3128"
+      - "联通-http-111-201-8888"
+      - "联通-http-124-128-8090"
+      - "其他-http-113-46-2388"
+      - "其他-http-39-106-8080"
+      - "其他-http-39-106-8080x"
+      - "其他-http-47-103-8080"
+      - "其他-http-8-148-21056"
+      - DIRECT
+  - name: "腾讯出口"
+    type: fallback
+    url: "https://qq.com/"
+    interval: 120
+    tolerance: 100
+    proxies:
+      - "电信-socks5-120-133-44031"
+      - "电信-socks5-120-133-44229"
+      - "电信-socks5-120-133-44238"
+      - "电信-socks5-120-133-44172"
+      - "电信-socks5-120-133-44178"
+      - "电信-socks5-120-133-44164"
+      - "电信-socks5-120-133-44052"
+      - "联通-socks5-120-133-44202"
+      - "联通-socks5-120-133-44161"
+      - "联通-socks5-120-133-44181"
+      - "联通-socks5-120-133-44250"
+      - "联通-socks5-120-133-44236"
+      - "联通-socks5-120-133-44006"
+      - "联通-socks5-120-133-44151"
+      - "联通-socks5-120-133-44204"
+      - "联通-socks5-58-19-1080"
+      - "移动-socks5-120-133-44218"
+      - "移动-socks5-120-133-44036"
+      - "移动-socks5-120-133-44143"
+      - "移动-socks5-120-133-44005"
+      - "移动-socks5-120-133-44021"
+      - "移动-socks5-221-176-1080"
+      - "移动-socks5-221-176-1080x"
+      - "移动-socks5-120-133-44131"
+      - "其他-socks5-39-106-1080"
+      - "其他-socks5-58-48-7302"
+      - "电信-http-113-118-9000"
+      - "电信-http-58-214-8080"
+      - "电信-http-59-36-21133"
+      - "电信-http-61-155-3128"
+      - "联通-http-111-201-8888"
+      - "联通-http-124-128-8090"
+      - "其他-http-113-46-2388"
+      - "其他-http-39-106-8080"
+      - "其他-http-39-106-8080x"
+      - "其他-http-47-103-8080"
+      - "其他-http-8-148-21056"
+      - DIRECT
+  - name: "360出口"
+    type: fallback
+    url: "https://360.cn/"
+    interval: 120
+    tolerance: 100
+    proxies:
+      - "电信-socks5-120-133-44031"
+      - "电信-socks5-120-133-44229"
+      - "电信-socks5-120-133-44238"
+      - "电信-socks5-120-133-44172"
+      - "电信-socks5-120-133-44178"
+      - "电信-socks5-120-133-44164"
+      - "电信-socks5-120-133-44052"
+      - "联通-socks5-120-133-44202"
+      - "联通-socks5-120-133-44161"
+      - "联通-socks5-120-133-44181"
+      - "联通-socks5-120-133-44250"
+      - "联通-socks5-120-133-44236"
+      - "联通-socks5-120-133-44006"
+      - "联通-socks5-120-133-44151"
+      - "联通-socks5-120-133-44204"
+      - "联通-socks5-58-19-1080"
+      - "移动-socks5-120-133-44218"
+      - "移动-socks5-120-133-44036"
+      - "移动-socks5-120-133-44143"
+      - "移动-socks5-120-133-44005"
+      - "移动-socks5-120-133-44021"
+      - "移动-socks5-221-176-1080"
+      - "移动-socks5-221-176-1080x"
+      - "移动-socks5-120-133-44131"
+      - "其他-socks5-39-106-1080"
+      - "其他-socks5-58-48-7302"
+      - "电信-http-113-118-9000"
+      - "电信-http-58-214-8080"
+      - "电信-http-59-36-21133"
+      - "电信-http-61-155-3128"
+      - "联通-http-111-201-8888"
+      - "联通-http-124-128-8090"
+      - "其他-http-113-46-2388"
+      - "其他-http-39-106-8080"
+      - "其他-http-39-106-8080x"
+      - "其他-http-47-103-8080"
+      - "其他-http-8-148-21056"
+      - DIRECT
+  - name: "百度出口"
+    type: fallback
+    url: "https://baidu.com/"
+    interval: 120
+    tolerance: 100
+    proxies:
+      - "电信-socks5-120-133-44031"
+      - "电信-socks5-120-133-44229"
+      - "电信-socks5-120-133-44238"
+      - "电信-socks5-120-133-44172"
+      - "电信-socks5-120-133-44178"
+      - "电信-socks5-120-133-44164"
+      - "电信-socks5-120-133-44052"
+      - "联通-socks5-120-133-44202"
+      - "联通-socks5-120-133-44161"
+      - "联通-socks5-120-133-44181"
+      - "联通-socks5-120-133-44250"
+      - "联通-socks5-120-133-44236"
+      - "联通-socks5-120-133-44006"
+      - "联通-socks5-120-133-44151"
+      - "联通-socks5-120-133-44204"
+      - "联通-socks5-58-19-1080"
+      - "移动-socks5-120-133-44218"
+      - "移动-socks5-120-133-44036"
+      - "移动-socks5-120-133-44143"
+      - "移动-socks5-120-133-44005"
+      - "移动-socks5-120-133-44021"
+      - "移动-socks5-221-176-1080"
+      - "移动-socks5-221-176-1080x"
+      - "移动-socks5-120-133-44131"
+      - "其他-socks5-39-106-1080"
+      - "其他-socks5-58-48-7302"
+      - "电信-http-113-118-9000"
+      - "电信-http-58-214-8080"
+      - "电信-http-59-36-21133"
+      - "电信-http-61-155-3128"
+      - "联通-http-111-201-8888"
+      - "联通-http-124-128-8090"
+      - "其他-http-113-46-2388"
+      - "其他-http-39-106-8080"
+      - "其他-http-39-106-8080x"
+      - "其他-http-47-103-8080"
+      - "其他-http-8-148-21056"
+      - DIRECT
+  - name: "豆包出口"
+    type: fallback
+    url: "https://doubao.com/"
+    interval: 120
+    tolerance: 100
+    proxies:
+      - "电信-socks5-120-133-44031"
+      - "电信-socks5-120-133-44229"
+      - "电信-socks5-120-133-44238"
+      - "电信-socks5-120-133-44172"
+      - "电信-socks5-120-133-44178"
+      - "电信-socks5-120-133-44164"
+      - "电信-socks5-120-133-44052"
+      - "联通-socks5-120-133-44202"
+      - "联通-socks5-120-133-44161"
+      - "联通-socks5-120-133-44181"
+      - "联通-socks5-120-133-44250"
+      - "联通-socks5-120-133-44236"
+      - "联通-socks5-120-133-44006"
+      - "联通-socks5-120-133-44151"
+      - "联通-socks5-120-133-44204"
+      - "联通-socks5-58-19-1080"
+      - "移动-socks5-120-133-44218"
+      - "移动-socks5-120-133-44036"
+      - "移动-socks5-120-133-44143"
+      - "移动-socks5-120-133-44005"
+      - "移动-socks5-120-133-44021"
+      - "移动-socks5-221-176-1080"
+      - "移动-socks5-221-176-1080x"
+      - "移动-socks5-120-133-44131"
+      - "其他-socks5-39-106-1080"
+      - "其他-socks5-58-48-7302"
+      - "电信-http-113-118-9000"
+      - "电信-http-58-214-8080"
+      - "电信-http-59-36-21133"
+      - "电信-http-61-155-3128"
+      - "联通-http-111-201-8888"
+      - "联通-http-124-128-8090"
+      - "其他-http-113-46-2388"
+      - "其他-http-39-106-8080"
+      - "其他-http-39-106-8080x"
+      - "其他-http-47-103-8080"
+      - "其他-http-8-148-21056"
+      - DIRECT
+rules:
+  - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+  - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+  - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+  - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+  - DOMAIN-SUFFIX,checkip.amazonaws.com,出口
+  - DOMAIN-SUFFIX,ipinfo.io,出口
+  - DOMAIN-SUFFIX,ip-api.com,出口
+  - DOMAIN-SUFFIX,douyin.com,抖音出口
+  - DOMAIN-SUFFIX,iesdouyin.com,抖音出口
+  - DOMAIN-SUFFIX,amemv.com,抖音出口
+  - DOMAIN-SUFFIX,snssdk.com,抖音出口
+  - DOMAIN-SUFFIX,douyinpic.com,抖音出口
+  - DOMAIN-SUFFIX,douyinstatic.com,抖音出口
+  - DOMAIN-SUFFIX,taobao.com,阿里出口
+  - DOMAIN-SUFFIX,tmall.com,阿里出口
+  - DOMAIN-SUFFIX,alicdn.com,阿里出口
+  - DOMAIN-SUFFIX,alipay.com,阿里出口
+  - DOMAIN-SUFFIX,aliyun.com,阿里出口
+  - DOMAIN-SUFFIX,aliyuncs.com,阿里出口
+  - DOMAIN-SUFFIX,tbcdn.cn,阿里出口
+  - DOMAIN-SUFFIX,qq.com,腾讯出口
+  - DOMAIN-SUFFIX,tencent.com,腾讯出口
+  - DOMAIN-SUFFIX,myqcloud.com,腾讯出口
+  - DOMAIN-SUFFIX,gtimg.com,腾讯出口
+  - DOMAIN-SUFFIX,qpic.cn,腾讯出口
+  - DOMAIN-SUFFIX,weixin.com,腾讯出口
+  - DOMAIN-SUFFIX,360.cn,360出口
+  - DOMAIN-SUFFIX,so.com,360出口
+  - DOMAIN-SUFFIX,qhimg.com,360出口
+  - DOMAIN-SUFFIX,qhres.com,360出口
+  - DOMAIN-SUFFIX,360safe.com,360出口
+  - DOMAIN-SUFFIX,baidu.com,百度出口
+  - DOMAIN-SUFFIX,bdstatic.com,百度出口
+  - DOMAIN-SUFFIX,bdimg.com,百度出口
+  - DOMAIN-SUFFIX,baidupcs.com,百度出口
+  - DOMAIN-SUFFIX,bcebos.com,百度出口
+  - DOMAIN-SUFFIX,doubao.com,豆包出口
+  - DOMAIN-SUFFIX,doubaocdn.com,豆包出口
+  - DOMAIN-SUFFIX,volces.com,豆包出口
+  - DOMAIN-SUFFIX,volcengine.com,豆包出口
+  - MATCH,DIRECT

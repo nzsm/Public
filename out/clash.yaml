@@ -1,5 +1,5 @@
-# 自动生成 · 2026-12-20 06:09:59 UTC
-# 节点数 27（其中支持 https 0 个）
+# 自动生成 · 2026-12-20 08:01:00 UTC
+# 节点数 24（其中支持 https 0 个）
 # 六大类各走一条独立链路：抖音=北京 阿里=杭州 腾讯=深圳 360=上海 百度=广州 豆包=成都
 # 某城市本轮没货时用剩余节点交错补位，六组互不重复，不会全塌成「自动」
 # 由 cn-proxy-auto 定时任务生成，请勿手工修改
@@ -18,30 +18,27 @@ proxies:
   - {name: "机房-101-132-222-120", type: http, server: 101.132.222.120, port: 80, udp: true}
   - {name: "机房-106-14-104-209", type: http, server: 106.14.104.209, port: 8080, udp: true}
   - {name: "机房-114-55-168-172", type: http, server: 114.55.168.172, port: 8080, udp: true}
+  - {name: "机房-120-24-21-113", type: http, server: 120.24.21.113, port: 21056, udp: true}
   - {name: "机房-120-26-0-11", type: http, server: 120.26.0.11, port: 8880, udp: true}
   - {name: "机房-120-55-240-71", type: http, server: 120.55.240.71, port: 8647, udp: true}
   - {name: "机房-121-40-189-171", type: http, server: 121.40.189.171, port: 8000, udp: true}
-  - {name: "机房-123-56-196-188", type: http, server: 123.56.196.188, port: 8080, udp: true}
-  - {name: "机房-39-100-88-89", type: socks5, server: 39.100.88.89, port: 80, udp: true}
+  - {name: "机房-123-57-0-163", type: http, server: 123.57.0.163, port: 8888, udp: true}
   - {name: "机房-39-106-165-196", type: socks5, server: 39.106.165.196, port: 1080, udp: true}
   - {name: "机房-39-106-165-196-02", type: http, server: 39.106.165.196, port: 8080, udp: true}
   - {name: "机房-39-106-170-168", type: http, server: 39.106.170.168, port: 8080, udp: true}
   - {name: "机房-39-106-192-29", type: http, server: 39.106.192.29, port: 8443, udp: true}
   - {name: "机房-47-103-30-64", type: http, server: 47.103.30.64, port: 8080, udp: true}
   - {name: "机房-47-105-210-152", type: http, server: 47.105.210.152, port: 9008, udp: true}
+  - {name: "机房-47-95-193-186", type: http, server: 47.95.193.186, port: 8080, udp: true}
   - {name: "机房-47-98-242-7", type: http, server: 47.98.242.7, port: 84, udp: true}
-  - {name: "机房-8-130-52-254", type: http, server: 8.130.52.254, port: 21056, udp: true}
+  - {name: "机房-8-134-115-60", type: http, server: 8.134.115.60, port: 21056, udp: true}
   - {name: "机房-8-138-217-152", type: http, server: 8.138.217.152, port: 21001, udp: true}
   - {name: "机房-8-148-23-173", type: http, server: 8.148.23.173, port: 21056, udp: true}
-  - {name: "移动-183-236-232-160", type: http, server: 183.236.232.160, port: 8080, udp: true}
-  - {name: "移动-39-172-97-192", type: http, server: 39.172.97.192, port: 8060, udp: true}
   - {name: "移动-39-175-75-53", type: http, server: 39.175.75.53, port: 30001, udp: true}
   - {name: "电信-103-139-212-87", type: http, server: 103.139.212.87, port: 7890, udp: true}
-  - {name: "电信-183-162-197-197", type: http, server: 183.162.197.197, port: 8060, udp: true}
-  - {name: "电信-58-48-84-30", type: socks5, server: 58.48.84.30, port: 7302, udp: true}
-  - {name: "联通-119-51-59-56", type: http, server: 119.51.65.228, port: 8085, udp: true}
-  - {name: "联通-139-227-221-39", type: http, server: 139.227.221.198, port: 8085, udp: true}
-  - {name: "联通-58-19-233-15", type: socks5, server: 58.19.233.15, port: 1080, udp: true}
+  - {name: "电信-140-246-125-194", type: http, server: 140.246.125.194, port: 9099, udp: true}
+  - {name: "联通-61-139-131-0", type: http, server: 119.51.65.228, port: 8085, udp: true}
+  - {name: "联通-139-227-221-69", type: http, server: 139.227.221.198, port: 8085, udp: true}
 proxy-groups:
   - name: "自动"
     type: url-test
@@ -53,30 +50,27 @@ proxy-groups:
       - "机房-101-132-222-120"
       - "机房-106-14-104-209"
       - "机房-114-55-168-172"
+      - "机房-120-24-21-113"
       - "机房-120-26-0-11"
       - "机房-120-55-240-71"
       - "机房-121-40-189-171"
-      - "机房-123-56-196-188"
-      - "机房-39-100-88-89"
+      - "机房-123-57-0-163"
       - "机房-39-106-165-196"
       - "机房-39-106-165-196-02"
       - "机房-39-106-170-168"
       - "机房-39-106-192-29"
       - "机房-47-103-30-64"
       - "机房-47-105-210-152"
+      - "机房-47-95-193-186"
       - "机房-47-98-242-7"
-      - "机房-8-130-52-254"
+      - "机房-8-134-115-60"
       - "机房-8-138-217-152"
       - "机房-8-148-23-173"
-      - "移动-183-236-232-160"
-      - "移动-39-172-97-192"
       - "移动-39-175-75-53"
       - "电信-103-139-212-87"
-      - "电信-183-162-197-197"
-      - "电信-58-48-84-30"
-      - "联通-119-51-59-56"
-      - "联通-139-227-221-39"
-      - "联通-58-19-233-15"
+      - "电信-140-246-125-194"
+      - "联通-61-139-131-0"
+      - "联通-139-227-221-69"
   - name: "出口"
     type: select
     proxies:
@@ -93,13 +87,12 @@ proxy-groups:
     url: "http://www.douyin.com/"
     interval: 600
     proxies:
-      - "机房-123-56-196-188"
-      - "机房-39-100-88-89"
+      - "机房-123-57-0-163"
       - "机房-39-106-165-196"
       - "机房-39-106-165-196-02"
       - "机房-39-106-170-168"
       - "机房-39-106-192-29"
-      - "机房-8-130-52-254"
+      - "机房-47-95-193-186"
       - "电信-103-139-212-87"
   - name: "阿里出口"
     type: fallback
@@ -118,7 +111,7 @@ proxy-groups:
     url: "http://www.qq.com/"
     interval: 600
     proxies:
-      - "电信-183-162-197-197"
+      - "机房-120-24-21-113"
   - name: "360出口"
     type: fallback
     url: "http://www.so.com/"
@@ -132,14 +125,14 @@ proxy-groups:
     url: "http://www.baidu.com/"
     interval: 600
     proxies:
+      - "机房-8-134-115-60"
       - "机房-8-138-217-152"
-      - "移动-183-236-232-160"
   - name: "豆包出口"
     type: fallback
     url: "http://www.doubao.com/"
     interval: 600
     proxies:
-      - "联通-139-227-221-39"
+      - "自动"   # 本轮一个节点都没有，只能回落自动
 rules:
   - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve

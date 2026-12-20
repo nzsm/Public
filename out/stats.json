@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-20T06:09:59Z",
-  "total": 27,
+  "generated": "2026-12-20T08:01:00Z",
+  "total": 24,
   "https": 0,
   "by_isp": {
-    "cmcc": 3,
-    "telecom": 3,
-    "unicom": 3,
-    "cloud": 18
+    "cmcc": 1,
+    "telecom": 2,
+    "unicom": 2,
+    "cloud": 19
   },
   "by_owner": {
     "抖音": 0,
-    "阿里": 18,
+    "阿里": 19,
     "腾讯": 0,
     "360": 0,
     "百度": 0,
     "豆包": 0,
-    "其他": 9
+    "其他": 5
   },
-  "candidates": 6622,
-  "seconds": 211.8
+  "candidates": 6625,
+  "seconds": 212.3
 }
