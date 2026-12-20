@@ -366,7 +366,7 @@ def main():
     L.append(f"# 自动生成 · {time.strftime('%Y-%m-%d %H:%M:%S UTC', time.gmtime())}")
     L.append(f"# 节点数 {len(nodes)}（其中支持 https {sum(1 for n in nodes if n['https'])} 个）")
     L.append("# 六大类各走一条独立链路：抖音=北京 阿里=杭州 腾讯=深圳 360=上海 百度=广州 豆包=成都")
-    L.append("# 某城市本轮没有节点时，该组自动回落「自动」，不会报错")
+    L.append("# 某城市本轮没货时用剩余节点交错补位，六组互不重复，不会全塌成「自动」")
     L.append("# 由 cn-proxy-auto 定时任务生成，请勿手工修改")
     L.append("mixed-port: 7890")
     L.append("allow-lan: false")
@@ -419,9 +419,21 @@ def main():
         L.append(f'      - "{cat}出口"')
     L.append("      - DIRECT")
 
+    # 先按城市分配；某城市本轮没货时，用剩余节点交错补位（六组互不重复），
+    # 避免界面上六个出口组全是「自动」被当成没生效
+    city_nodes = {}
     for cat in CATS:
         ck = CAT_CITY.get(cat, "")
-        mine = [n for n in nodes if ck and ck in (n.get("city") or "")]
+        city_nodes[cat] = [n for n in nodes if ck and ck in (n.get("city") or "")]
+    used = {(n["server"], n["port"]) for lst in city_nodes.values() for n in lst}
+    left = [n for n in nodes if (n["server"], n["port"]) not in used]
+    for i, cat in enumerate(CATS):
+        if not city_nodes[cat]:
+            city_nodes[cat] = left[i::len(CATS)]
+
+    for cat in CATS:
+        ck = CAT_CITY.get(cat, "")
+        mine = city_nodes[cat]
         L.append(f'  - name: "{cat}出口"')
         L.append("    type: fallback")
         L.append(f'    url: "{CAT_HEALTH.get(cat, "http://" + PROBE_HOST + "/")}"')
@@ -431,7 +443,7 @@ def main():
             for n in mine:
                 L.append(f'      - "{names[(n["server"], n["port"])]}"')
         else:
-            L.append(f'      - "自动"   # 本轮没有{ck}的节点，先回落全量自动')
+            L.append(f'      - "自动"   # 本轮一个节点都没有，只能回落自动')
 
     L.append("rules:")
     L.append("  - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve")
