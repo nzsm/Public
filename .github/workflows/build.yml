@@ -45,6 +45,7 @@ jobs:
           MIHOMO_BIN: ./mihomo
           OUT_DIR: out
         run: |
+          pip install --quiet pyyaml
           curl -sL -o mihomo.gz https://github.com/MetaCubeX/mihomo/releases/download/v1.19.0/mihomo-linux-amd64-compatible-v1.19.0.gz
           gunzip -f mihomo.gz && chmod +x mihomo && ./mihomo -v
           python3 scripts/build_global.py
