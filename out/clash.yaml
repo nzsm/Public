@@ -1,0 +1,475 @@
+# 自动生成 · 2026-12-20 00:02:25 UTC
+# 节点数 102（其中支持 https 0 个）
+# 由 cn-proxy-auto 定时任务生成，请勿手工修改
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: true
+unified-delay: true
+tcp-concurrent: true
+dns:
+  enable: true
+  ipv6: true
+  nameserver: [223.5.5.5, 119.29.29.29, '2400:3200::1']
+proxies:
+  - {name: "机房-39-102-208-189", type: socks5, server: 39.102.208.189, port: 1081, udp: true}
+  - {name: "机房-39-102-208-189-02", type: socks5, server: 39.102.208.189, port: 80, udp: true}
+  - {name: "机房-39-102-208-189-03", type: socks5, server: 39.102.208.189, port: 3128, udp: true}
+  - {name: "机房-39-102-208-189-04", type: socks5, server: 39.102.208.189, port: 8008, udp: true}
+  - {name: "机房-39-102-208-23", type: socks5, server: 39.102.208.23, port: 8443, udp: true}
+  - {name: "机房-39-102-208-23-02", type: socks5, server: 39.102.208.23, port: 10002, udp: true}
+  - {name: "机房-39-102-208-23-03", type: socks5, server: 39.102.208.23, port: 8888, udp: true}
+  - {name: "机房-39-102-208-23-04", type: socks5, server: 39.102.208.23, port: 9080, udp: true}
+  - {name: "机房-39-102-208-23-05", type: socks5, server: 39.102.208.23, port: 9098, udp: true}
+  - {name: "机房-39-102-208-23-06", type: socks5, server: 39.102.208.23, port: 80, udp: true}
+  - {name: "机房-39-102-208-23-07", type: socks5, server: 39.102.208.23, port: 3128, udp: true}
+  - {name: "机房-39-102-208-23-08", type: socks5, server: 39.102.208.23, port: 3129, udp: true}
+  - {name: "机房-39-102-208-23-09", type: socks5, server: 39.102.208.23, port: 8080, udp: true}
+  - {name: "机房-39-102-208-23-10", type: socks5, server: 39.102.208.23, port: 8081, udp: true}
+  - {name: "机房-39-102-208-236", type: socks5, server: 39.102.208.236, port: 10000, udp: true}
+  - {name: "机房-39-102-208-236-02", type: socks5, server: 39.102.208.236, port: 3128, udp: true}
+  - {name: "机房-39-102-208-236-03", type: socks5, server: 39.102.208.236, port: 9080, udp: true}
+  - {name: "机房-39-102-208-236-04", type: socks5, server: 39.102.208.236, port: 34567, udp: true}
+  - {name: "机房-39-102-208-236-05", type: socks5, server: 39.102.208.236, port: 8090, udp: true}
+  - {name: "机房-39-102-209-121", type: socks5, server: 39.102.209.121, port: 8888, udp: true}
+  - {name: "机房-39-102-209-121-02", type: socks5, server: 39.102.209.121, port: 8081, udp: true}
+  - {name: "机房-39-102-209-121-03", type: socks5, server: 39.102.209.121, port: 10002, udp: true}
+  - {name: "机房-39-102-209-121-04", type: socks5, server: 39.102.209.121, port: 9080, udp: true}
+  - {name: "机房-39-102-209-121-05", type: socks5, server: 39.102.209.121, port: 9098, udp: true}
+  - {name: "机房-39-102-213-50", type: socks5, server: 39.102.213.50, port: 8080, udp: true}
+  - {name: "机房-39-102-213-50-02", type: socks5, server: 39.102.213.50, port: 8888, udp: true}
+  - {name: "机房-39-102-213-50-03", type: socks5, server: 39.102.213.50, port: 10002, udp: true}
+  - {name: "机房-39-102-213-50-04", type: socks5, server: 39.102.213.50, port: 34567, udp: true}
+  - {name: "机房-39-102-214-192", type: socks5, server: 39.102.214.192, port: 80, udp: true}
+  - {name: "机房-39-102-214-192-02", type: socks5, server: 39.102.214.192, port: 9098, udp: true}
+  - {name: "机房-39-102-214-192-03", type: socks5, server: 39.102.214.192, port: 6379, udp: true}
+  - {name: "机房-39-102-214-192-04", type: socks5, server: 39.102.214.192, port: 9080, udp: true}
+  - {name: "机房-39-102-214-192-05", type: socks5, server: 39.102.214.192, port: 8080, udp: true}
+  - {name: "机房-39-102-214-192-06", type: socks5, server: 39.102.214.192, port: 8081, udp: true}
+  - {name: "机房-39-102-214-192-07", type: socks5, server: 39.102.214.192, port: 8888, udp: true}
+  - {name: "机房-39-102-214-192-08", type: socks5, server: 39.102.214.192, port: 10000, udp: true}
+  - {name: "机房-39-102-214-208", type: socks5, server: 39.102.214.208, port: 8008, udp: true}
+  - {name: "机房-39-102-214-208-02", type: socks5, server: 39.102.214.208, port: 8080, udp: true}
+  - {name: "机房-39-102-214-208-03", type: socks5, server: 39.102.214.208, port: 80, udp: true}
+  - {name: "机房-39-102-214-208-04", type: socks5, server: 39.102.214.208, port: 8081, udp: true}
+  - {name: "机房-39-102-214-208-05", type: socks5, server: 39.102.214.208, port: 8443, udp: true}
+  - {name: "机房-39-102-214-208-06", type: socks5, server: 39.102.214.208, port: 9080, udp: true}
+  - {name: "机房-39-102-214-208-07", type: socks5, server: 39.102.214.208, port: 9999, udp: true}
+  - {name: "机房-47-104-28-135", type: socks5, server: 47.104.28.135, port: 9200, udp: true}
+  - {name: "机房-47-104-28-135-02", type: socks5, server: 47.104.28.135, port: 80, udp: true}
+  - {name: "机房-47-104-28-135-03", type: socks5, server: 47.104.28.135, port: 3128, udp: true}
+  - {name: "机房-47-104-28-135-04", type: socks5, server: 47.104.28.135, port: 8008, udp: true}
+  - {name: "机房-47-104-28-135-05", type: socks5, server: 47.104.28.135, port: 8080, udp: true}
+  - {name: "机房-47-104-28-135-06", type: socks5, server: 47.104.28.135, port: 9080, udp: true}
+  - {name: "机房-47-109-110-100", type: socks5, server: 47.109.110.100, port: 9098, udp: true}
+  - {name: "机房-47-109-110-100-02", type: socks5, server: 47.109.110.100, port: 8081, udp: true}
+  - {name: "机房-47-109-110-100-03", type: socks5, server: 47.109.110.100, port: 3128, udp: true}
+  - {name: "机房-47-109-83-196", type: socks5, server: 47.109.83.196, port: 3128, udp: true}
+  - {name: "机房-47-109-83-196-02", type: socks5, server: 47.109.83.196, port: 9098, udp: true}
+  - {name: "机房-47-109-83-196-03", type: socks5, server: 47.109.83.196, port: 9080, udp: true}
+  - {name: "机房-47-109-83-196-04", type: socks5, server: 47.109.83.196, port: 8081, udp: true}
+  - {name: "机房-47-109-83-196-05", type: socks5, server: 47.109.83.196, port: 8008, udp: true}
+  - {name: "机房-47-109-83-196-06", type: socks5, server: 47.109.83.196, port: 80, udp: true}
+  - {name: "机房-47-109-83-196-07", type: socks5, server: 47.109.83.196, port: 8080, udp: true}
+  - {name: "机房-47-116-126-57", type: socks5, server: 47.116.126.57, port: 9080, udp: true}
+  - {name: "机房-47-116-126-57-02", type: socks5, server: 47.116.126.57, port: 9098, udp: true}
+  - {name: "机房-47-116-126-57-03", type: socks5, server: 47.116.126.57, port: 1111, udp: true}
+  - {name: "机房-47-116-126-57-04", type: socks5, server: 47.116.126.57, port: 80, udp: true}
+  - {name: "机房-47-116-126-57-05", type: socks5, server: 47.116.126.57, port: 7890, udp: true}
+  - {name: "机房-47-116-126-57-06", type: socks5, server: 47.116.126.57, port: 3128, udp: true}
+  - {name: "机房-47-116-126-57-07", type: socks5, server: 47.116.126.57, port: 1080, udp: true}
+  - {name: "机房-47-116-126-57-08", type: socks5, server: 47.116.126.57, port: 8080, udp: true}
+  - {name: "机房-47-119-19-221", type: socks5, server: 47.119.19.221, port: 3128, udp: true}
+  - {name: "机房-47-119-19-221-02", type: socks5, server: 47.119.19.221, port: 4006, udp: true}
+  - {name: "机房-47-119-19-221-03", type: socks5, server: 47.119.19.221, port: 8081, udp: true}
+  - {name: "机房-47-119-19-221-04", type: socks5, server: 47.119.19.221, port: 8085, udp: true}
+  - {name: "机房-47-119-20-8", type: socks5, server: 47.119.20.8, port: 1111, udp: true}
+  - {name: "机房-47-119-20-8-02", type: socks5, server: 47.119.20.8, port: 8080, udp: true}
+  - {name: "机房-47-120-0-231", type: socks5, server: 47.120.0.231, port: 80, udp: true}
+  - {name: "机房-47-120-0-231-02", type: socks5, server: 47.120.0.231, port: 3128, udp: true}
+  - {name: "机房-47-120-0-231-03", type: socks5, server: 47.120.0.231, port: 8080, udp: true}
+  - {name: "机房-47-120-0-231-04", type: socks5, server: 47.120.0.231, port: 8081, udp: true}
+  - {name: "机房-47-120-0-231-05", type: socks5, server: 47.120.0.231, port: 9098, udp: true}
+  - {name: "机房-47-121-182-88", type: socks5, server: 47.121.182.88, port: 8008, udp: true}
+  - {name: "机房-47-121-182-88-02", type: socks5, server: 47.121.182.88, port: 8090, udp: true}
+  - {name: "机房-47-121-182-88-03", type: socks5, server: 47.121.182.88, port: 8081, udp: true}
+  - {name: "机房-47-121-182-88-04", type: socks5, server: 47.121.182.88, port: 1110, udp: true}
+  - {name: "机房-47-121-182-88-05", type: socks5, server: 47.121.182.88, port: 3128, udp: true}
+  - {name: "机房-8-130-54-67", type: socks5, server: 8.130.54.67, port: 8004, udp: true}
+  - {name: "机房-8-130-54-67-02", type: socks5, server: 8.130.54.67, port: 3129, udp: true}
+  - {name: "机房-8-130-54-67-03", type: socks5, server: 8.130.54.67, port: 8008, udp: true}
+  - {name: "机房-8-130-54-67-04", type: socks5, server: 8.130.54.67, port: 80, udp: true}
+  - {name: "机房-8-130-54-67-05", type: socks5, server: 8.130.54.67, port: 9000, udp: true}
+  - {name: "机房-8-130-54-67-06", type: socks5, server: 8.130.54.67, port: 8081, udp: true}
+  - {name: "机房-8-134-149-133", type: socks5, server: 8.134.149.133, port: 9080, udp: true}
+  - {name: "机房-8-134-149-133-02", type: socks5, server: 8.134.149.133, port: 8800, udp: true}
+  - {name: "机房-8-134-149-133-03", type: socks5, server: 8.134.149.133, port: 8443, udp: true}
+  - {name: "机房-8-138-125-130", type: socks5, server: 8.138.125.130, port: 9080, udp: true}
+  - {name: "机房-8-138-149-37", type: socks5, server: 8.138.149.37, port: 8889, udp: true}
+  - {name: "机房-8-138-149-37-02", type: socks5, server: 8.138.149.37, port: 8080, udp: true}
+  - {name: "机房-8-138-149-37-03", type: socks5, server: 8.138.149.37, port: 3333, udp: true}
+  - {name: "机房-8-138-149-37-04", type: socks5, server: 8.138.149.37, port: 9098, udp: true}
+  - {name: "机房-8-138-149-37-05", type: socks5, server: 8.138.149.37, port: 80, udp: true}
+  - {name: "机房-8-138-149-37-06", type: socks5, server: 8.138.149.37, port: 3128, udp: true}
+  - {name: "机房-8-148-22-214", type: socks5, server: 8.148.22.214, port: 20002, udp: true}
+  - {name: "机房-8-148-22-214-02", type: socks5, server: 8.148.22.214, port: 3128, udp: true}
+  - {name: "机房-8-148-22-214-03", type: socks5, server: 8.148.22.214, port: 9080, udp: true}
+proxy-groups:
+  - name: "自动"
+    type: url-test
+    url: "http://checkip.amazonaws.com/"
+    interval: 300
+    tolerance: 100
+    lazy: false
+    proxies:
+      - "机房-39-102-208-189"
+      - "机房-39-102-208-189-02"
+      - "机房-39-102-208-189-03"
+      - "机房-39-102-208-189-04"
+      - "机房-39-102-208-23"
+      - "机房-39-102-208-23-02"
+      - "机房-39-102-208-23-03"
+      - "机房-39-102-208-23-04"
+      - "机房-39-102-208-23-05"
+      - "机房-39-102-208-23-06"
+      - "机房-39-102-208-23-07"
+      - "机房-39-102-208-23-08"
+      - "机房-39-102-208-23-09"
+      - "机房-39-102-208-23-10"
+      - "机房-39-102-208-236"
+      - "机房-39-102-208-236-02"
+      - "机房-39-102-208-236-03"
+      - "机房-39-102-208-236-04"
+      - "机房-39-102-208-236-05"
+      - "机房-39-102-209-121"
+      - "机房-39-102-209-121-02"
+      - "机房-39-102-209-121-03"
+      - "机房-39-102-209-121-04"
+      - "机房-39-102-209-121-05"
+      - "机房-39-102-213-50"
+      - "机房-39-102-213-50-02"
+      - "机房-39-102-213-50-03"
+      - "机房-39-102-213-50-04"
+      - "机房-39-102-214-192"
+      - "机房-39-102-214-192-02"
+      - "机房-39-102-214-192-03"
+      - "机房-39-102-214-192-04"
+      - "机房-39-102-214-192-05"
+      - "机房-39-102-214-192-06"
+      - "机房-39-102-214-192-07"
+      - "机房-39-102-214-192-08"
+      - "机房-39-102-214-208"
+      - "机房-39-102-214-208-02"
+      - "机房-39-102-214-208-03"
+      - "机房-39-102-214-208-04"
+      - "机房-39-102-214-208-05"
+      - "机房-39-102-214-208-06"
+      - "机房-39-102-214-208-07"
+      - "机房-47-104-28-135"
+      - "机房-47-104-28-135-02"
+      - "机房-47-104-28-135-03"
+      - "机房-47-104-28-135-04"
+      - "机房-47-104-28-135-05"
+      - "机房-47-104-28-135-06"
+      - "机房-47-109-110-100"
+      - "机房-47-109-110-100-02"
+      - "机房-47-109-110-100-03"
+      - "机房-47-109-83-196"
+      - "机房-47-109-83-196-02"
+      - "机房-47-109-83-196-03"
+      - "机房-47-109-83-196-04"
+      - "机房-47-109-83-196-05"
+      - "机房-47-109-83-196-06"
+      - "机房-47-109-83-196-07"
+      - "机房-47-116-126-57"
+      - "机房-47-116-126-57-02"
+      - "机房-47-116-126-57-03"
+      - "机房-47-116-126-57-04"
+      - "机房-47-116-126-57-05"
+      - "机房-47-116-126-57-06"
+      - "机房-47-116-126-57-07"
+      - "机房-47-116-126-57-08"
+      - "机房-47-119-19-221"
+      - "机房-47-119-19-221-02"
+      - "机房-47-119-19-221-03"
+      - "机房-47-119-19-221-04"
+      - "机房-47-119-20-8"
+      - "机房-47-119-20-8-02"
+      - "机房-47-120-0-231"
+      - "机房-47-120-0-231-02"
+      - "机房-47-120-0-231-03"
+      - "机房-47-120-0-231-04"
+      - "机房-47-120-0-231-05"
+      - "机房-47-121-182-88"
+      - "机房-47-121-182-88-02"
+      - "机房-47-121-182-88-03"
+      - "机房-47-121-182-88-04"
+      - "机房-47-121-182-88-05"
+      - "机房-8-130-54-67"
+      - "机房-8-130-54-67-02"
+      - "机房-8-130-54-67-03"
+      - "机房-8-130-54-67-04"
+      - "机房-8-130-54-67-05"
+      - "机房-8-130-54-67-06"
+      - "机房-8-134-149-133"
+      - "机房-8-134-149-133-02"
+      - "机房-8-134-149-133-03"
+      - "机房-8-138-125-130"
+      - "机房-8-138-149-37"
+      - "机房-8-138-149-37-02"
+      - "机房-8-138-149-37-03"
+      - "机房-8-138-149-37-04"
+      - "机房-8-138-149-37-05"
+      - "机房-8-138-149-37-06"
+      - "机房-8-148-22-214"
+      - "机房-8-148-22-214-02"
+      - "机房-8-148-22-214-03"
+  - name: "出口"
+    type: select
+    proxies:
+      - "自动"
+      - "抖音出口"
+      - "阿里出口"
+      - "腾讯出口"
+      - "360出口"
+      - "百度出口"
+      - "豆包出口"
+      - DIRECT
+  - name: "抖音出口"
+    type: url-test
+    url: "http://checkip.amazonaws.com/"
+    interval: 300
+    tolerance: 100
+    proxies:
+      - "自动"   # 本轮没有该归属的免费出口，回落全量自动
+  - name: "阿里出口"
+    type: url-test
+    url: "http://checkip.amazonaws.com/"
+    interval: 300
+    tolerance: 100
+    proxies:
+      - "机房-39-102-208-189"
+      - "机房-39-102-208-189-02"
+      - "机房-39-102-208-189-03"
+      - "机房-39-102-208-189-04"
+      - "机房-39-102-208-23"
+      - "机房-39-102-208-23-02"
+      - "机房-39-102-208-23-03"
+      - "机房-39-102-208-23-04"
+      - "机房-39-102-208-23-05"
+      - "机房-39-102-208-23-06"
+      - "机房-39-102-208-23-07"
+      - "机房-39-102-208-23-08"
+      - "机房-39-102-208-23-09"
+      - "机房-39-102-208-23-10"
+      - "机房-39-102-208-236"
+      - "机房-39-102-208-236-02"
+      - "机房-39-102-208-236-03"
+      - "机房-39-102-208-236-04"
+      - "机房-39-102-208-236-05"
+      - "机房-39-102-209-121"
+      - "机房-39-102-209-121-02"
+      - "机房-39-102-209-121-03"
+      - "机房-39-102-209-121-04"
+      - "机房-39-102-209-121-05"
+      - "机房-39-102-213-50"
+      - "机房-39-102-213-50-02"
+      - "机房-39-102-213-50-03"
+      - "机房-39-102-213-50-04"
+      - "机房-39-102-214-192"
+      - "机房-39-102-214-192-02"
+      - "机房-39-102-214-192-03"
+      - "机房-39-102-214-192-04"
+      - "机房-39-102-214-192-05"
+      - "机房-39-102-214-192-06"
+      - "机房-39-102-214-192-07"
+      - "机房-39-102-214-192-08"
+      - "机房-39-102-214-208"
+      - "机房-39-102-214-208-02"
+      - "机房-39-102-214-208-03"
+      - "机房-39-102-214-208-04"
+      - "机房-39-102-214-208-05"
+      - "机房-39-102-214-208-06"
+      - "机房-39-102-214-208-07"
+      - "机房-47-104-28-135"
+      - "机房-47-104-28-135-02"
+      - "机房-47-104-28-135-03"
+      - "机房-47-104-28-135-04"
+      - "机房-47-104-28-135-05"
+      - "机房-47-104-28-135-06"
+      - "机房-47-109-110-100"
+      - "机房-47-109-110-100-02"
+      - "机房-47-109-110-100-03"
+      - "机房-47-109-83-196"
+      - "机房-47-109-83-196-02"
+      - "机房-47-109-83-196-03"
+      - "机房-47-109-83-196-04"
+      - "机房-47-109-83-196-05"
+      - "机房-47-109-83-196-06"
+      - "机房-47-109-83-196-07"
+      - "机房-47-116-126-57"
+      - "机房-47-116-126-57-02"
+      - "机房-47-116-126-57-03"
+      - "机房-47-116-126-57-04"
+      - "机房-47-116-126-57-05"
+      - "机房-47-116-126-57-06"
+      - "机房-47-116-126-57-07"
+      - "机房-47-116-126-57-08"
+      - "机房-47-119-19-221"
+      - "机房-47-119-19-221-02"
+      - "机房-47-119-19-221-03"
+      - "机房-47-119-19-221-04"
+      - "机房-47-119-20-8"
+      - "机房-47-119-20-8-02"
+      - "机房-47-120-0-231"
+      - "机房-47-120-0-231-02"
+      - "机房-47-120-0-231-03"
+      - "机房-47-120-0-231-04"
+      - "机房-47-120-0-231-05"
+      - "机房-47-121-182-88"
+      - "机房-47-121-182-88-02"
+      - "机房-47-121-182-88-03"
+      - "机房-47-121-182-88-04"
+      - "机房-47-121-182-88-05"
+      - "机房-8-130-54-67"
+      - "机房-8-130-54-67-02"
+      - "机房-8-130-54-67-03"
+      - "机房-8-130-54-67-04"
+      - "机房-8-130-54-67-05"
+      - "机房-8-130-54-67-06"
+      - "机房-8-134-149-133"
+      - "机房-8-134-149-133-02"
+      - "机房-8-134-149-133-03"
+      - "机房-8-138-125-130"
+      - "机房-8-138-149-37"
+      - "机房-8-138-149-37-02"
+      - "机房-8-138-149-37-03"
+      - "机房-8-138-149-37-04"
+      - "机房-8-138-149-37-05"
+      - "机房-8-138-149-37-06"
+      - "机房-8-148-22-214"
+      - "机房-8-148-22-214-02"
+      - "机房-8-148-22-214-03"
+  - name: "腾讯出口"
+    type: url-test
+    url: "http://checkip.amazonaws.com/"
+    interval: 300
+    tolerance: 100
+    proxies:
+      - "自动"   # 本轮没有该归属的免费出口，回落全量自动
+  - name: "360出口"
+    type: url-test
+    url: "http://checkip.amazonaws.com/"
+    interval: 300
+    tolerance: 100
+    proxies:
+      - "自动"   # 本轮没有该归属的免费出口，回落全量自动
+  - name: "百度出口"
+    type: url-test
+    url: "http://checkip.amazonaws.com/"
+    interval: 300
+    tolerance: 100
+    proxies:
+      - "自动"   # 本轮没有该归属的免费出口，回落全量自动
+  - name: "豆包出口"
+    type: url-test
+    url: "http://checkip.amazonaws.com/"
+    interval: 300
+    tolerance: 100
+    proxies:
+      - "自动"   # 本轮没有该归属的免费出口，回落全量自动
+rules:
+  - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+  - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+  - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+  - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+  - IP-CIDR6,fc00::/7,DIRECT,no-resolve
+  - DOMAIN-SUFFIX,checkip.amazonaws.com,出口
+  # 本批没有支持 https 的节点：443 直连，且必须排在四大类规则之前，
+  # 否则抖音/淘宝/QQ/360 的 https 页面会被送进不支持 443 的节点而打不开
+  - DST-PORT,443,DIRECT
+  - DST-PORT,8443,DIRECT
+  # 六大类分流（对 80 端口的请求生效）：抖音/阿里/腾讯/360/百度/豆包
+  - DOMAIN-SUFFIX,douyin.com,抖音出口
+  - DOMAIN-SUFFIX,douyinvod.com,抖音出口
+  - DOMAIN-SUFFIX,douyinpic.com,抖音出口
+  - DOMAIN-SUFFIX,douyinstatic.com,抖音出口
+  - DOMAIN-SUFFIX,douyincdn.com,抖音出口
+  - DOMAIN-SUFFIX,iesdouyin.com,抖音出口
+  - DOMAIN-SUFFIX,amemv.com,抖音出口
+  - DOMAIN-SUFFIX,snssdk.com,抖音出口
+  - DOMAIN-SUFFIX,byteimg.com,抖音出口
+  - DOMAIN-SUFFIX,bytedance.com,抖音出口
+  - DOMAIN-SUFFIX,bytecdn.cn,抖音出口
+  - DOMAIN-SUFFIX,bytednsdoc.com,抖音出口
+  - DOMAIN-SUFFIX,pstatp.com,抖音出口
+  - DOMAIN-SUFFIX,toutiao.com,抖音出口
+  - DOMAIN-SUFFIX,zijieapi.com,抖音出口
+  - DOMAIN-SUFFIX,volccdn.com,抖音出口
+  - DOMAIN-SUFFIX,ibytedtos.com,抖音出口
+  - DOMAIN-SUFFIX,ixigua.com,抖音出口
+  - DOMAIN-SUFFIX,bytegoofy.com,抖音出口
+  - DOMAIN-SUFFIX,douyinec.com,抖音出口
+  - DOMAIN-SUFFIX,taobao.com,阿里出口
+  - DOMAIN-SUFFIX,tmall.com,阿里出口
+  - DOMAIN-SUFFIX,tmall.hk,阿里出口
+  - DOMAIN-SUFFIX,alipay.com,阿里出口
+  - DOMAIN-SUFFIX,alipayobjects.com,阿里出口
+  - DOMAIN-SUFFIX,alipay.cn,阿里出口
+  - DOMAIN-SUFFIX,aliyun.com,阿里出口
+  - DOMAIN-SUFFIX,aliyuncs.com,阿里出口
+  - DOMAIN-SUFFIX,alicdn.com,阿里出口
+  - DOMAIN-SUFFIX,1688.com,阿里出口
+  - DOMAIN-SUFFIX,alibaba.com,阿里出口
+  - DOMAIN-SUFFIX,dingtalk.com,阿里出口
+  - DOMAIN-SUFFIX,alibaba-inc.com,阿里出口
+  - DOMAIN-SUFFIX,taobaocdn.com,阿里出口
+  - DOMAIN-SUFFIX,tbcdn.cn,阿里出口
+  - DOMAIN-SUFFIX,amap.com,阿里出口
+  - DOMAIN-SUFFIX,autonavi.com,阿里出口
+  - DOMAIN-SUFFIX,youku.com,阿里出口
+  - DOMAIN-SUFFIX,uc.cn,阿里出口
+  - DOMAIN-SUFFIX,ucweb.com,阿里出口
+  - DOMAIN-SUFFIX,cainiao.com,阿里出口
+  - DOMAIN-SUFFIX,qq.com,腾讯出口
+  - DOMAIN-SUFFIX,qqmail.com,腾讯出口
+  - DOMAIN-SUFFIX,qpic.cn,腾讯出口
+  - DOMAIN-SUFFIX,qlogo.cn,腾讯出口
+  - DOMAIN-SUFFIX,gtimg.com,腾讯出口
+  - DOMAIN-SUFFIX,gtimg.cn,腾讯出口
+  - DOMAIN-SUFFIX,weixin.com,腾讯出口
+  - DOMAIN-SUFFIX,wechat.com,腾讯出口
+  - DOMAIN-SUFFIX,weixinbridge.com,腾讯出口
+  - DOMAIN-SUFFIX,tencent.com,腾讯出口
+  - DOMAIN-SUFFIX,tencent-cloud.com,腾讯出口
+  - DOMAIN-SUFFIX,tencentcloudapi.com,腾讯出口
+  - DOMAIN-SUFFIX,myqcloud.com,腾讯出口
+  - DOMAIN-SUFFIX,qcloud.com,腾讯出口
+  - DOMAIN-SUFFIX,tenpay.com,腾讯出口
+  - DOMAIN-SUFFIX,servicewechat.com,腾讯出口
+  - DOMAIN-SUFFIX,qidian.com,腾讯出口
+  - DOMAIN-SUFFIX,tencentmusic.com,腾讯出口
+  - DOMAIN-SUFFIX,360.cn,360出口
+  - DOMAIN-SUFFIX,360.com,360出口
+  - DOMAIN-SUFFIX,so.com,360出口
+  - DOMAIN-SUFFIX,360safe.com,360出口
+  - DOMAIN-SUFFIX,qhimg.com,360出口
+  - DOMAIN-SUFFIX,qhres.com,360出口
+  - DOMAIN-SUFFIX,qhcdn.com,360出口
+  - DOMAIN-SUFFIX,qihoo.com,360出口
+  - DOMAIN-SUFFIX,qihoo.net,360出口
+  - DOMAIN-SUFFIX,360tp.com,360出口
+  - DOMAIN-SUFFIX,baidu.com,百度出口
+  - DOMAIN-SUFFIX,bdstatic.com,百度出口
+  - DOMAIN-SUFFIX,bdimg.com,百度出口
+  - DOMAIN-SUFFIX,baidupcs.com,百度出口
+  - DOMAIN-SUFFIX,bcebos.com,百度出口
+  - DOMAIN-SUFFIX,baiducontent.com,百度出口
+  - DOMAIN-SUFFIX,bdurl.cn,百度出口
+  - DOMAIN-SUFFIX,iqiyi.com,百度出口
+  - DOMAIN-SUFFIX,doubao.com,豆包出口
+  - DOMAIN-SUFFIX,doubaocdn.com,豆包出口
+  - DOMAIN-SUFFIX,volces.com,豆包出口
+  - DOMAIN-SUFFIX,volcengine.com,豆包出口
+  - MATCH,出口
