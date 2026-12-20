@@ -374,7 +374,7 @@ def write_yaml(nodes, local_ip, secs):
     L = []
     L.append("# 自动生成 · " + time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()))
     L.append(f"# https 专用版：{len(nodes)} 个节点，全部通过 SSL 握手 + https 回显，出口在中国境内")
-    L.append("# 这份配置里没有 DST-PORT,443,DIRECT，六类站点的 https 真的走节点")
+    L.append("# 只有两个组：进口后只需点「出口」→「自动」，别的都不用碰")
     L.append("# 由 cn-proxy-auto 定时任务生成，请勿手工修改")
     L.append("mixed-port: 7890")
     L.append("allow-lan: false")
@@ -405,33 +405,20 @@ def write_yaml(nodes, local_ip, secs):
     L.append("proxy-groups:")
     L.append('  - name: "自动"')
     L.append("    type: fallback")
-    L.append(f'    url: "{CAT_HEALTH["抖音"]}"')
+    L.append('    url: "https://www.baidu.com/"')
     L.append("    interval: 60")
     L.append("    tolerance: 50")
     L.append("    proxies:")
     for n in nodes:
         L.append(f'      - "{names[(n["server"], n["port"])]}"')
-    if not nodes:
-        L.append("      - DIRECT")
+    L.append("      - DIRECT")
     L.append('  - name: "出口"')
     L.append("    type: select")
     L.append("    proxies:")
     L.append('      - "自动"')
-    for c in CATS:
-        L.append(f'      - "{c}出口"')
+    for n in nodes:
+        L.append(f'      - "{names[(n["server"], n["port"])]}"')
     L.append("      - DIRECT")
-    for i, c in enumerate(CATS):
-        L.append(f'  - name: "{c}出口"')
-        L.append("    type: fallback")
-        L.append(f'    url: "{CAT_HEALTH[c]}"')
-        L.append("    interval: 60")
-        L.append("    tolerance: 100")
-        L.append("    proxies:")
-        # 节点少的时候切片会让某组全是死节点，这里每组都挂全量（轮换起点不同）+ DIRECT 兜底
-        mine = nodes  # 六组用同一顺序，避免某组先挑到刚掉线的节点
-        for n in mine:
-            L.append(f'      - "{names[(n["server"], n["port"])]}"')
-        L.append("      - DIRECT")
     L.append("rules:")
     L.append("  - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve")
     L.append("  - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve")
@@ -439,10 +426,10 @@ def write_yaml(nodes, local_ip, secs):
     L.append("  - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve")
     for echo in (ECHO_HOST, "ipinfo.io", "ip-api.com", "icanhazip.com",
                  "ip.sb", "myip.ipip.net", "cip.cc", "ipip.net"):
-        L.append(f"  - DOMAIN-SUFFIX,{echo},出口")
+        L.append(f"  - DOMAIN-SUFFIX,{echo},自动")
     for c in CATS:
         for d in CAT_DOMAINS[c]:
-            L.append(f"  - DOMAIN-SUFFIX,{d},{c}出口")
+            L.append(f"  - DOMAIN-SUFFIX,{d},自动")
     L.append("  - MATCH,DIRECT")
     with open(os.path.join(OUT_DIR, "https.yaml"), "w", encoding="utf-8") as f:
         f.write("\n".join(L) + "\n")
