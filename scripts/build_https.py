@@ -54,7 +54,7 @@ CAT_DOMAINS = {
     "百度": ["baidu.com", "bdstatic.com", "bdimg.com", "baidupcs.com", "bcebos.com"],
     "豆包": ["doubao.com", "doubaocdn.com", "volces.com", "volcengine.com"],
 }
-CAT_HEALTH = {c: "https://" + CAT_DOMAINS[c][0] + "/" for c in CATS}
+CAT_HEALTH = {c: "https://www.baidu.com/" for c in CATS}  # 统一用百度做探活，比各站稳
 
 
 def http_get(url, timeout=45):
@@ -315,9 +315,10 @@ def main():
                 for host in VERIFY_HOSTS:
                     if domain_ok(r, host):
                         passed += 1
-                if passed < 2:                  # 至少能真的打开 2 个目标站，否则不要
-                    print(f"  - {r['server']}:{r['port']} 域名验收只过 {passed}/3，丢掉", flush=True)
-                    continue
+                r["tier"] = "A" if passed >= 2 else "B"
+                r["passed"] = passed
+                tail = "能打开网页" if r["tier"] == "A" else f"仅443通({passed}/3)"
+                print(f"    └ {r['server']}:{r['port']} 域名验收 {passed}/3 → {r['tier']} {tail}", flush=True)
                 got.append(r)
                 print(f"  ✓ {r['type']:<6} {r['server']}:{r['port']} → 出口 {r['exit']}", flush=True)
             if i % 1000 == 0:
@@ -327,7 +328,8 @@ def main():
     print("[4.5/5] 查出口归属", flush=True)
     got = annotate(got) if got else got
     order = {"电信": 0, "联通": 1, "移动": 2, "其他": 3}
-    got.sort(key=lambda x: (x["type"] != "socks5", order.get(x["isp"], 3), x["exit"], x["port"]))
+    got.sort(key=lambda x: (x.get("tier") != "A", x["type"] != "socks5",
+                            -x.get("passed", 0), order.get(x["isp"], 3), x["exit"], x["port"]))
     write_yaml(got, local_ip, int(time.time() - t0))
     print("[5/5] 已写 out/https.yaml", flush=True)
 
@@ -388,7 +390,7 @@ def write_yaml(nodes, local_ip, secs):
     L.append("proxies:")
     for n in nodes:
         p = n["server"].split(".")
-        nm = f'{n.get("isp", "?")}-{n["type"]}-{p[0]}-{p[1]}-{n["port"]}'
+        nm = f'{n.get("tier", "?")}-{n.get("isp", "?")}-{n["type"]}-{p[0]}-{p[1]}-{n["port"]}'
         while nm in seen:
             nm += "x"
         seen.add(nm)
@@ -404,7 +406,7 @@ def write_yaml(nodes, local_ip, secs):
     L.append('  - name: "自动"')
     L.append("    type: fallback")
     L.append(f'    url: "{CAT_HEALTH["抖音"]}"')
-    L.append("    interval: 120")
+    L.append("    interval: 60")
     L.append("    tolerance: 50")
     L.append("    proxies:")
     for n in nodes:
@@ -422,7 +424,7 @@ def write_yaml(nodes, local_ip, secs):
         L.append(f'  - name: "{c}出口"')
         L.append("    type: fallback")
         L.append(f'    url: "{CAT_HEALTH[c]}"')
-        L.append("    interval: 120")
+        L.append("    interval: 60")
         L.append("    tolerance: 100")
         L.append("    proxies:")
         # 节点少的时候切片会让某组全是死节点，这里每组都挂全量（轮换起点不同）+ DIRECT 兜底
