@@ -318,7 +318,7 @@ def write_yaml(nodes, local_ip, secs):
     L.append('  - name: "自动"')
     L.append("    type: fallback")
     L.append(f'    url: "{CAT_HEALTH["抖音"]}"')
-    L.append("    interval: 300")
+    L.append("    interval: 120")
     L.append("    tolerance: 50")
     L.append("    proxies:")
     for n in nodes:
@@ -336,10 +336,11 @@ def write_yaml(nodes, local_ip, secs):
         L.append(f'  - name: "{c}出口"')
         L.append("    type: fallback")
         L.append(f'    url: "{CAT_HEALTH[c]}"')
-        L.append("    interval: 300")
+        L.append("    interval: 120")
         L.append("    tolerance: 100")
         L.append("    proxies:")
-        mine = [n for j, n in enumerate(nodes) if j % len(CATS) == i] or nodes
+        # 节点少的时候切片会让某组全是死节点，这里每组都挂全量（轮换起点不同）+ DIRECT 兜底
+        mine = nodes  # 六组用同一顺序，避免某组先挑到刚掉线的节点
         for n in mine:
             L.append(f'      - "{names[(n["server"], n["port"])]}"')
         L.append("      - DIRECT")
