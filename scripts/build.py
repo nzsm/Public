@@ -87,6 +87,11 @@ CAT_DOMAINS = {
 CATS = ("抖音", "阿里", "腾讯", "360", "百度", "豆包")
 # 豆包属于字节系，节点归属上看不出区别，所以和抖音共用同一批归属节点
 CAT_ALIAS = {"豆包": "抖音"}
+# 六家各走一条独立链路：每家绑定一个城市出口（按 ip-api 的城市字段匹配，含"市"字也认）
+CAT_CITY = {"抖音": "北京", "阿里": "杭州", "腾讯": "深圳", "360": "上海", "百度": "广州", "豆包": "成都"}
+CAT_HEALTH = {"抖音": "http://www.douyin.com/", "阿里": "http://www.taobao.com/",
+              "腾讯": "http://www.qq.com/", "360": "http://www.so.com/",
+              "百度": "http://www.baidu.com/", "豆包": "http://www.doubao.com/"}
 OWNER_KEY = [("百度", ("baidu", "百度")),
              ("阿里", ("阿里", "alibaba", "aliyun")),
              ("腾讯", ("腾讯", "tencent")),
@@ -96,7 +101,7 @@ OWNER_KEY = [("百度", ("baidu", "百度")),
 
 def owner_of(ip, cache):
     """按 ip 归属打标：抖音/阿里/腾讯/360/其他（查不到就归其他）"""
-    txt = cache.get(ip, "")
+    txt = (cache.get(ip) or {}).get("txt", "")
     low = txt.lower()
     for key, kws in OWNER_KEY:
         if any(k.lower() in low for k in kws):
@@ -111,13 +116,15 @@ def load_owners(ips):
     for i in range(0, len(ips), 100):
         chunk = ips[i:i + 100]
         try:
-            body = json.dumps([{"query": ip, "fields": "query,isp,org,as"} for ip in chunk]).encode()
+            body = json.dumps([{"query": ip, "fields": "query,isp,org,as,city"} for ip in chunk]).encode()
             req = urllib.request.Request("http://ip-api.com/batch?lang=zh-CN", data=body,
                                          headers={"Content-Type": "application/json"})
             with urllib.request.urlopen(req, timeout=30) as r:
                 for item in json.loads(r.read()):
-                    out[item.get("query", "")] = " ".join(
-                        str(item.get(k, "")) for k in ("isp", "org", "as"))
+                    out[item.get("query", "")] = {
+                        "txt": " ".join(str(item.get(k, "")) for k in ("isp", "org", "as")),
+                        "city": item.get("city", "") or "",
+                    }
         except Exception as e:
             print(f"  归属识别跳过（{e}）", flush=True)
             break
@@ -342,6 +349,7 @@ def main():
     owners = load_owners(sorted({n["server"] for n in nodes})) if nodes else {}
     for n in nodes:
         n["cat"] = owner_of(n["server"], owners)
+        n["city"] = (owners.get(n["server"]) or {}).get("city", "")
     cat_cnt = {k: sum(1 for n in nodes if n["cat"] == k) for k in CATS + ("其他",)}
     print(f"      归属分布 {cat_cnt}", flush=True)
 
@@ -357,6 +365,8 @@ def main():
     L = []
     L.append(f"# 自动生成 · {time.strftime('%Y-%m-%d %H:%M:%S UTC', time.gmtime())}")
     L.append(f"# 节点数 {len(nodes)}（其中支持 https {sum(1 for n in nodes if n['https'])} 个）")
+    L.append("# 六大类各走一条独立链路：抖音=北京 阿里=杭州 腾讯=深圳 360=上海 百度=广州 豆包=成都")
+    L.append("# 某城市本轮没有节点时，该组自动回落「自动」，不会报错")
     L.append("# 由 cn-proxy-auto 定时任务生成，请勿手工修改")
     L.append("mixed-port: 7890")
     L.append("allow-lan: false")
@@ -410,18 +420,18 @@ def main():
     L.append("      - DIRECT")
 
     for cat in CATS:
-        mine = [n for n in nodes if n["cat"] == CAT_ALIAS.get(cat, cat)]
+        ck = CAT_CITY.get(cat, "")
+        mine = [n for n in nodes if ck and ck in (n.get("city") or "")]
         L.append(f'  - name: "{cat}出口"')
-        L.append("    type: url-test")
-        L.append(f'    url: "http://{PROBE_HOST}/"')
-        L.append("    interval: 300")
-        L.append("    tolerance: 100")
+        L.append("    type: fallback")
+        L.append(f'    url: "{CAT_HEALTH.get(cat, "http://" + PROBE_HOST + "/")}"')
+        L.append("    interval: 600")
         L.append("    proxies:")
         if mine:
             for n in mine:
                 L.append(f'      - "{names[(n["server"], n["port"])]}"')
         else:
-            L.append('      - "自动"   # 本轮没有该归属的免费出口，回落全量自动')
+            L.append(f'      - "自动"   # 本轮没有{ck}的节点，先回落全量自动')
 
     L.append("rules:")
     L.append("  - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve")
