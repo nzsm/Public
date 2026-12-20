@@ -1,5 +1,5 @@
-# 自动生成 · 2026-12-20 12:22:42 UTC
-# https 专用版：9 个节点，全部通过 SSL 握手 + https 回显，出口在中国境内
+# 自动生成 · 2026-12-20 15:13:52 UTC
+# https 专用版：11 个节点，全部通过 SSL 握手 + https 回显，出口在中国境内
 # 只有两个组：进口后只需点「出口」→「自动」，别的都不用碰
 # 由 cn-proxy-auto 定时任务生成，请勿手工修改
 mixed-port: 7890
@@ -14,57 +14,65 @@ dns:
     - 223.5.5.5
     - 119.29.29.29
 proxies:
-  - name: "A-电信-http-113-118-9000"
+  - name: "A-其他-http-101-251-8080"
     type: http
-    server: 113.118.159.127
-    port: 9000
+    server: 101.251.204.174
+    port: 8080
     udp: true
     skip-cert-verify: true
-  - name: "B-移动-socks5-120-133-44001"
+  - name: "B-联通-socks5-120-133-44012"
     type: socks5
     server: 120.133.82.62
-    port: 44001
+    port: 44012
     udp: true
-  - name: "B-电信-http-183-240-18080"
+  - name: "B-电信-socks5-120-133-44238"
+    type: socks5
+    server: 120.133.82.62
+    port: 44238
+    udp: true
+  - name: "B-联通-socks5-120-133-44236"
+    type: socks5
+    server: 120.133.82.62
+    port: 44236
+    udp: true
+  - name: "B-移动-socks5-120-133-44008"
+    type: socks5
+    server: 120.133.82.62
+    port: 44008
+    udp: true
+  - name: "B-移动-socks5-221-176-1080"
+    type: socks5
+    server: 221.176.85.228
+    port: 1080
+    udp: true
+  - name: "B-联通-http-111-196-8888"
     type: http
-    server: 183.240.196.54
-    port: 18080
+    server: 111.196.26.36
+    port: 8888
     udp: true
     skip-cert-verify: true
-  - name: "B-联通-http-123-139-8118"
+  - name: "B-联通-http-113-57-5200"
     type: http
-    server: 123.139.36.11
-    port: 8118
+    server: 113.57.120.47
+    port: 5200
+    udp: true
+    skip-cert-verify: true
+  - name: "B-电信-http-59-36-21133"
+    type: http
+    server: 59.36.239.108
+    port: 21133
+    udp: true
+    skip-cert-verify: true
+  - name: "B-联通-http-124-128-8090"
+    type: http
+    server: 124.128.149.84
+    port: 8090
     udp: true
     skip-cert-verify: true
   - name: "B-其他-http-39-106-8080"
     type: http
-    server: 39.106.170.168
+    server: 39.106.165.196
     port: 8080
-    udp: true
-    skip-cert-verify: true
-  - name: "B-其他-http-8-140-3128"
-    type: http
-    server: 8.140.104.98
-    port: 3128
-    udp: true
-    skip-cert-verify: true
-  - name: "B-联通-http-111-199-9000"
-    type: http
-    server: 111.199.234.107
-    port: 9000
-    udp: true
-    skip-cert-verify: true
-  - name: "B-联通-http-218-60-80"
-    type: http
-    server: 218.60.0.214
-    port: 80
-    udp: true
-    skip-cert-verify: true
-  - name: "B-其他-http-58-33-2021"
-    type: http
-    server: 58.33.109.114
-    port: 2021
     udp: true
     skip-cert-verify: true
 proxy-groups:
@@ -74,29 +82,33 @@ proxy-groups:
     interval: 60
     tolerance: 50
     proxies:
-      - "A-电信-http-113-118-9000"
-      - "B-移动-socks5-120-133-44001"
-      - "B-电信-http-183-240-18080"
-      - "B-联通-http-123-139-8118"
+      - "A-其他-http-101-251-8080"
+      - "B-联通-socks5-120-133-44012"
+      - "B-电信-socks5-120-133-44238"
+      - "B-联通-socks5-120-133-44236"
+      - "B-移动-socks5-120-133-44008"
+      - "B-移动-socks5-221-176-1080"
+      - "B-联通-http-111-196-8888"
+      - "B-联通-http-113-57-5200"
+      - "B-电信-http-59-36-21133"
+      - "B-联通-http-124-128-8090"
       - "B-其他-http-39-106-8080"
-      - "B-其他-http-8-140-3128"
-      - "B-联通-http-111-199-9000"
-      - "B-联通-http-218-60-80"
-      - "B-其他-http-58-33-2021"
       - DIRECT
   - name: "出口"
     type: select
     proxies:
       - "自动"
-      - "A-电信-http-113-118-9000"
-      - "B-移动-socks5-120-133-44001"
-      - "B-电信-http-183-240-18080"
-      - "B-联通-http-123-139-8118"
+      - "A-其他-http-101-251-8080"
+      - "B-联通-socks5-120-133-44012"
+      - "B-电信-socks5-120-133-44238"
+      - "B-联通-socks5-120-133-44236"
+      - "B-移动-socks5-120-133-44008"
+      - "B-移动-socks5-221-176-1080"
+      - "B-联通-http-111-196-8888"
+      - "B-联通-http-113-57-5200"
+      - "B-电信-http-59-36-21133"
+      - "B-联通-http-124-128-8090"
       - "B-其他-http-39-106-8080"
-      - "B-其他-http-8-140-3128"
-      - "B-联通-http-111-199-9000"
-      - "B-联通-http-218-60-80"
-      - "B-其他-http-58-33-2021"
       - DIRECT
 rules:
   - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
