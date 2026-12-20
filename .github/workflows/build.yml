@@ -1,1 +1,51 @@
+name: build-cn-proxy
 
+on:
+  schedule:
+    # 每小时 17 分跑一次（UTC）。GitHub 定时任务可能延迟几分钟，属正常
+    - cron: '17 * * * *'
+  workflow_dispatch:        # 也可以在网页上手动点一下立即跑
+
+permissions:
+  contents: write           # 需要写权限，才能把 out/ 提交回仓库
+
+concurrency:
+  group: build-cn-proxy
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 抓取 + 验活 + 生成配置
+        env:
+          LIMIT: '3000'        # 每轮最多测 3000 个候选，够用且省时间
+          CONCURRENCY: '300'
+          TIMEOUT: '8'
+          ONLY_HTTPS: '0'      # 免费池基本没有 https 节点，改成 1 会得到空列表
+        run: python3 scripts/build.py
+
+      - name: 记录历史（方便看 IP 掉没掉）
+        run: |
+          mkdir -p out
+          echo "$(date -u +%FT%TZ) $(cat out/stats.json)" >> out/history.log
+          tail -n 200 out/history.log > out/history.tmp && mv out/history.tmp out/history.log
+
+      - name: 提交回仓库
+        run: |
+          git config user.name  "cn-proxy-bot"
+          git config user.email "cn-proxy-bot@users.noreply.github.com"
+          git add out
+          if ! git diff --quiet || ! git diff --cached --quiet; then
+            git commit -m "chore: 自动更新节点 $(date -u +%FT%TZ)"
+            git push
+          else
+            echo "无变化，跳过提交"
+          fi
