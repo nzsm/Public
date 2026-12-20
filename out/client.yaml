@@ -1,0 +1,83 @@
+# ============================================================
+# 影视源 · 云仓订阅版（这个地址直接粘进代理软件就行）
+#
+# 节点来源：nzsm/Public 云仓，每 3 小时自动体检刷新
+#   境外池 out/global.yaml —— 内核实测过的可用境外节点
+#   国内池 out/https.yaml —— 中国大陆 443 可用 IP
+#
+# 分组三个：
+#   「境外自动」影视源/境外站走这里，默认用它
+#   「国内自动」国内出口（备用）
+#   「出口」    当前生效的选择
+#
+# 规则：大陆 IP 直连，其余走「境外自动」。
+#       微信、银行、地图、抖音这些是大陆 IP，永远直连，不受节点死活影响。
+# ============================================================
+
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+
+dns:
+  enable: true
+  ipv6: false
+  nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+
+proxy-providers:
+  pool-global:
+    type: http
+    url: "https://gh-proxy.com/https://raw.githubusercontent.com/nzsm/Public/main/out/global.yaml"
+    interval: 3600
+    path: ./pool_global.yaml
+    health-check:
+      enable: true
+      url: "https://www.gstatic.com/generate_204"
+      interval: 300
+
+  pool-cn:
+    type: http
+    url: "https://gh-proxy.com/https://raw.githubusercontent.com/nzsm/Public/main/out/https.yaml"
+    interval: 3600
+    path: ./pool_cn.yaml
+    health-check:
+      enable: true
+      url: "https://www.baidu.com/"
+      interval: 300
+
+proxy-groups:
+  - name: "境外自动"
+    type: url-test
+    url: "https://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 100
+    lazy: true
+    use:
+      - pool-global
+
+  - name: "国内自动"
+    type: url-test
+    url: "https://www.baidu.com/"
+    interval: 300
+    tolerance: 100
+    lazy: true
+    use:
+      - pool-cn
+
+  - name: "出口"
+    type: select
+    proxies:
+      - 境外自动
+      - 国内自动
+      - DIRECT
+
+rules:
+  - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+  - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+  - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+  - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT
+  - MATCH,境外自动
