@@ -1,0 +1,61 @@
+# ============================================================
+# 国内出口 · 电信+联通专用池（移动及其他运营商全部剔除）
+# 自动更新：GitHub Actions 每 3 小时重跑一次，只留真能走 https 的
+# 生成时间 2026-12-20 20:31:18，本轮测 2911 个，存活 3 个
+# 用法：导入 → 「出口」选「国内自动」
+# ============================================================
+
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+
+dns:
+  enable: true
+  ipv6: false
+  nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  fallback:
+    - 223.6.6.6
+
+proxies:
+  - name: "电信-49.87.33.51"
+    type: socks5
+    server: 49.87.33.51
+    port: 8989
+    udp: true
+  - name: "电信-120.133.82.62"
+    type: socks5
+    server: 120.133.82.62
+    port: 44068
+    udp: true
+  - name: "联通-58.19.233.15"
+    type: socks5
+    server: 58.19.233.15
+    port: 1080
+    udp: true
+
+proxy-groups:
+  - name: "国内自动"
+    type: url-test
+    url: "https://www.baidu.com/"
+    interval: 300
+    tolerance: 100
+    proxies:
+      - "电信-49.87.33.51"
+      - "电信-120.133.82.62"
+      - "联通-58.19.233.15"
+
+  - name: "出口"
+    type: select
+    proxies:
+      - "国内自动"
+      - "电信-49.87.33.51"
+      - "电信-120.133.82.62"
+      - "联通-58.19.233.15"
+      - DIRECT
+
+rules:
+  - MATCH,出口
