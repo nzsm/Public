@@ -16,7 +16,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -50,13 +50,23 @@ jobs:
           gunzip -f mihomo.gz && chmod +x mihomo && ./mihomo -v
           python3 scripts/build_global.py
 
+      - name: 跑电信+联通专用池（移动剔除）
+        env:
+          LIMIT: '12000'
+          CONCURRENCY: '400'
+          TIMEOUT: '6'
+          OUT_DIR: out
+        run: python3 scripts/build_teluni.py
+
       - name: 记录历史（方便看 IP 掉没掉）
         run: |
           mkdir -p out
           echo "$(date -u +%FT%TZ) $(cat out/stats.json)" >> out/history.log
           tail -n 200 out/history.log > out/history.tmp && mv out/history.tmp out/history.log
           echo "$(date -u +%FT%TZ) $(cat out/https-stats.json)" >> out/https-history.log
-                    echo "$(date -u +%FT%TZ) $(cat out/global-stats.json)" >> out/global-history.log
+                    echo "$(date -u +%FT%TZ) $(cat out/teluni-stats.json)" >> out/teluni-history.log
+          tail -n 200 out/teluni-history.log > out/teluni-history.tmp && mv out/teluni-history.tmp out/teluni-history.log
+          echo "$(date -u +%FT%TZ) $(cat out/global-stats.json)" >> out/global-history.log
           tail -n 200 out/global-history.log > out/global-history.tmp && mv out/global-history.tmp out/global-history.log
           tail -n 200 out/https-history.log > out/https-history.tmp && mv out/https-history.tmp out/https-history.log
 
