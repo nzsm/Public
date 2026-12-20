@@ -13,7 +13,7 @@
   OUT_DIR     输出目录，默认 out
   CONCURRENCY 并发数，默认 300
 """
-import asyncio, ipaddress, os, re, socket, ssl, sys, time, json
+import asyncio, concurrent.futures, ipaddress, os, re, socket, ssl, sys, time, json
 from bisect import bisect_right
 
 SOURCES = [
@@ -60,6 +60,9 @@ TLS_HOST = "www.baidu.com"
 # 调 wrap_socket，必然抛异常 → https 永远判成 False，这是历史 https=0 的根因）
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_https import via_socks5 as _v5, via_http as _vh  # noqa: E402
+
+
+_TLS_POOL = concurrent.futures.ThreadPoolExecutor(max_workers=max(CONC, 64))
 
 
 def https_probe(ip, port):
@@ -235,7 +238,7 @@ async def probe_socks5(ip, port):
             elif h[3] == 3:
                 n = await r.readexactly(1); await r.readexactly(n[0] + 2)
             else: await r.readexactly(18)
-            https = await asyncio.get_running_loop().run_in_executor(None, https_probe, ip, port)
+            https = await asyncio.get_running_loop().run_in_executor(_TLS_POOL, https_probe, ip, port)
         w.close()
         # 2) 出口 IP
         r, w = await asyncio.wait_for(asyncio.open_connection(ip, port), T)
@@ -273,7 +276,7 @@ async def probe_http(ip, port):
                 l = await asyncio.wait_for(r.readline(), T)
                 if l in (b"\r\n", b"\n", b""):
                     break
-            https = await asyncio.get_running_loop().run_in_executor(None, https_probe, ip, port)
+            https = await asyncio.get_running_loop().run_in_executor(_TLS_POOL, https_probe, ip, port)
         w.close()
     except Exception:
         https = False
