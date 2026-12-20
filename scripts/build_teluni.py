@@ -85,8 +85,8 @@ def main():
                 for host in bh.VERIFY_HOSTS:
                     if bh.domain_ok(r, host):
                         passed += 1
-                if passed == 0 and r["type"] != "socks5":
-                    continue                                  # http 假节点一律不要
+                if passed == 0:
+                    continue                                  # 0/3 的一律不要（含只能开淘宝的假节点）
                 r["passed"] = passed
                 r["tier"] = "A" if passed >= 2 else "B"
                 got.append(r)
@@ -128,10 +128,9 @@ def write(nodes, secs, tested):
         L.append("")
         L.append("proxy-groups:")
         L.append('  - name: "国内自动"')
-        L.append("    type: url-test")
+        L.append("    type: fallback")
         L.append('    url: "https://www.baidu.com/"')
-        L.append("    interval: 300")
-        L.append("    tolerance: 100")
+        L.append("    interval: 60")
         L.append("    proxies: []")
         L.append("")
         L.append('  - name: "出口"')
@@ -161,10 +160,9 @@ def write(nodes, secs, tested):
     L.append("")
     L.append("proxy-groups:")
     L.append('  - name: "国内自动"')
-    L.append("    type: url-test")
+    L.append("    type: fallback")
     L.append('    url: "https://www.baidu.com/"')
-    L.append("    interval: 300")
-    L.append("    tolerance: 100")
+    L.append("    interval: 60")
     L.append("    proxies:")
     for nm in names:
         L.append(f'      - "{nm}"')
