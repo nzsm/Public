@@ -76,3 +76,15 @@
   "hysteria2": 1
  }
 }
+2026-12-21T15:27:33Z {
+ "generated": "2026-12-21T15:24:11Z",
+ "tested": 411,
+ "alive": 329,
+ "kept": 80,
+ "by_type": {
+  "vmess": 33,
+  "ss": 44,
+  "http": 2,
+  "vless": 1
+ }
+}
