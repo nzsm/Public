@@ -88,3 +88,15 @@
   "vless": 1
  }
 }
+2026-12-21T22:50:26Z {
+ "generated": "2026-12-21T22:46:33Z",
+ "tested": 411,
+ "alive": 332,
+ "kept": 80,
+ "by_type": {
+  "http": 2,
+  "vmess": 28,
+  "ss": 49,
+  "vless": 1
+ }
+}

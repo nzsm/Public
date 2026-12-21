@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21T15:24:11Z",
+ "generated": "2026-12-21T22:46:33Z",
  "tested": 411,
- "alive": 329,
+ "alive": 332,
  "kept": 80,
  "by_type": {
-  "vmess": 33,
-  "ss": 44,
   "http": 2,
+  "vmess": 28,
+  "ss": 49,
   "vless": 1
  }
 }
