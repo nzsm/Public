@@ -1,7 +1,7 @@
 # ============================================================
 # 国内出口 · 电信+联通专用池（移动及其他运营商全部剔除）
 # 自动更新：GitHub Actions 每 3 小时重跑一次，只留真能走 https 的
-# 生成时间 2026-12-22 06:51:38，本轮测 2947 个，存活 6 个
+# 生成时间 2026-12-22 17:01:06，本轮测 2980 个，存活 28 个
 # 用法：导入 → 「出口」选「国内自动」
 # ============================================================
 
@@ -21,15 +21,27 @@ dns:
     - 223.6.6.6
 
 proxies:
-  - name: "联通-111.201.126.12"
+  - name: "电信-58.254.153.146"
     type: http
-    server: 111.201.126.12
+    server: 58.254.153.146
+    port: 17981
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-111.196.25.0"
+    type: http
+    server: 111.196.25.0
     port: 8888
     udp: true
     skip-cert-verify: true
-  - name: "联通-114.244.216.82"
+  - name: "联通-111.201.123.109"
     type: http
-    server: 114.244.216.82
+    server: 111.201.123.109
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.244.212.147"
+    type: http
+    server: 114.244.212.147
     port: 8888
     udp: true
     skip-cert-verify: true
@@ -39,21 +51,141 @@ proxies:
     port: 8888
     udp: true
     skip-cert-verify: true
+  - name: "联通-114.246.192.141"
+    type: http
+    server: 114.246.192.141
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.246.194.217"
+    type: http
+    server: 114.246.194.217
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.246.196.207"
+    type: http
+    server: 114.246.196.207
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.246.197.148"
+    type: http
+    server: 114.246.197.148
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.246.199.162"
+    type: http
+    server: 114.246.199.162
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.246.201.23"
+    type: http
+    server: 114.246.201.23
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.246.203.146"
+    type: http
+    server: 114.246.203.146
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.246.203.74"
+    type: http
+    server: 114.246.203.74
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.246.204.81"
+    type: http
+    server: 114.246.204.81
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.246.205.124"
+    type: http
+    server: 114.246.205.124
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.246.206.166"
+    type: http
+    server: 114.246.206.166
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.246.206.34"
+    type: http
+    server: 114.246.206.34
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.249.225.60"
+    type: http
+    server: 114.249.225.60
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.249.231.76"
+    type: http
+    server: 114.249.231.76
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.252.190.140"
+    type: http
+    server: 114.252.190.140
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.252.202.217"
+    type: http
+    server: 114.252.202.217
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-123.115.234.41"
+    type: http
+    server: 123.115.234.41
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-123.121.102.111"
+    type: http
+    server: 123.121.102.111
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-123.121.130.175"
+    type: http
+    server: 123.121.130.175
+    port: 8888
+    udp: true
+    skip-cert-verify: true
   - name: "联通-114.249.226.67"
     type: http
     server: 114.249.226.67
     port: 8888
     udp: true
     skip-cert-verify: true
-  - name: "联通-123.115.236.116"
+  - name: "联通-114.252.207.231"
     type: http
-    server: 123.115.236.116
+    server: 114.252.207.231
     port: 8888
     udp: true
     skip-cert-verify: true
-  - name: "联通-114.244.221.68"
+  - name: "联通-114.246.200.176"
     type: http
-    server: 114.244.221.68
+    server: 114.246.200.176
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.246.200.83"
+    type: http
+    server: 114.246.200.83
     port: 8888
     udp: true
     skip-cert-verify: true
@@ -64,23 +196,67 @@ proxy-groups:
     url: "https://www.baidu.com/"
     interval: 60
     proxies:
-      - "联通-111.201.126.12"
-      - "联通-114.244.216.82"
+      - "电信-58.254.153.146"
+      - "联通-111.196.25.0"
+      - "联通-111.201.123.109"
+      - "联通-114.244.212.147"
       - "联通-114.244.219.61"
+      - "联通-114.246.192.141"
+      - "联通-114.246.194.217"
+      - "联通-114.246.196.207"
+      - "联通-114.246.197.148"
+      - "联通-114.246.199.162"
+      - "联通-114.246.201.23"
+      - "联通-114.246.203.146"
+      - "联通-114.246.203.74"
+      - "联通-114.246.204.81"
+      - "联通-114.246.205.124"
+      - "联通-114.246.206.166"
+      - "联通-114.246.206.34"
+      - "联通-114.249.225.60"
+      - "联通-114.249.231.76"
+      - "联通-114.252.190.140"
+      - "联通-114.252.202.217"
+      - "联通-123.115.234.41"
+      - "联通-123.121.102.111"
+      - "联通-123.121.130.175"
       - "联通-114.249.226.67"
-      - "联通-123.115.236.116"
-      - "联通-114.244.221.68"
+      - "联通-114.252.207.231"
+      - "联通-114.246.200.176"
+      - "联通-114.246.200.83"
 
   - name: "出口"
     type: select
     proxies:
       - "国内自动"
-      - "联通-111.201.126.12"
-      - "联通-114.244.216.82"
+      - "电信-58.254.153.146"
+      - "联通-111.196.25.0"
+      - "联通-111.201.123.109"
+      - "联通-114.244.212.147"
       - "联通-114.244.219.61"
+      - "联通-114.246.192.141"
+      - "联通-114.246.194.217"
+      - "联通-114.246.196.207"
+      - "联通-114.246.197.148"
+      - "联通-114.246.199.162"
+      - "联通-114.246.201.23"
+      - "联通-114.246.203.146"
+      - "联通-114.246.203.74"
+      - "联通-114.246.204.81"
+      - "联通-114.246.205.124"
+      - "联通-114.246.206.166"
+      - "联通-114.246.206.34"
+      - "联通-114.249.225.60"
+      - "联通-114.249.231.76"
+      - "联通-114.252.190.140"
+      - "联通-114.252.202.217"
+      - "联通-123.115.234.41"
+      - "联通-123.121.102.111"
+      - "联通-123.121.130.175"
       - "联通-114.249.226.67"
-      - "联通-123.115.236.116"
-      - "联通-114.244.221.68"
+      - "联通-114.252.207.231"
+      - "联通-114.246.200.176"
+      - "联通-114.246.200.83"
       - DIRECT
 
 rules:
