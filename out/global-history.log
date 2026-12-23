@@ -156,3 +156,18 @@
   "socks5": 2
  }
 }
+2026-12-23T14:00:07Z {
+ "generated": "2026-12-23T13:52:44Z",
+ "tested": 392,
+ "alive": 268,
+ "kept": 80,
+ "by_type": {
+  "http": 9,
+  "ss": 43,
+  "vmess": 19,
+  "vless": 6,
+  "hysteria": 1,
+  "socks5": 1,
+  "trojan": 1
+ }
+}
