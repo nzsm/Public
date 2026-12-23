@@ -171,3 +171,17 @@
   "trojan": 1
  }
 }
+2026-12-23T20:58:47Z {
+ "generated": "2026-12-23T20:50:50Z",
+ "tested": 392,
+ "alive": 273,
+ "kept": 80,
+ "by_type": {
+  "vmess": 19,
+  "http": 8,
+  "ss": 44,
+  "vless": 5,
+  "socks5": 2,
+  "hysteria": 2
+ }
+}
