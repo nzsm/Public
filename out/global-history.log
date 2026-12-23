@@ -143,3 +143,16 @@
   "hysteria": 2
  }
 }
+2026-12-23T06:23:06Z {
+ "generated": "2026-12-23T06:11:03Z",
+ "tested": 397,
+ "alive": 296,
+ "kept": 80,
+ "by_type": {
+  "vmess": 25,
+  "ss": 43,
+  "http": 6,
+  "vless": 4,
+  "socks5": 2
+ }
+}
