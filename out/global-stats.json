@@ -1,12 +1,13 @@
 {
- "generated": "2026-12-24T10:32:19Z",
- "tested": 284,
- "alive": 183,
+ "generated": "2026-12-24T18:54:56Z",
+ "tested": 341,
+ "alive": 214,
  "kept": 80,
  "by_type": {
+  "ss": 65,
+  "vmess": 9,
   "http": 2,
-  "ss": 75,
-  "vmess": 2,
-  "vless": 1
+  "vless": 2,
+  "hysteria": 2
  }
 }
