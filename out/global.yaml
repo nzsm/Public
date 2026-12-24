@@ -11,11 +11,78 @@ dns:
   - 223.5.5.5
   - 119.29.29.29
 proxies:
+- name: http-172.64.69.89-443
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: ss-158.173.4.9-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.4.9
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-176.116.32.9-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.116.32.9
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-38.99.82.25-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.99.82.25
+  type: ss
 - cipher: aes-256-gcm
   name: ss-178.93.212.72-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.72
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-178.93.212.18-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.18
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-178.93.212.36-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.36
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-178.93.212.27-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.27
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-178.93.212.117-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.117
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-178.93.212.153-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.153
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-178.93.212.198-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.198
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-178.93.212.63-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.63
   type: ss
 - cipher: aes-256-gcm
   name: ss-216.122.186.45-19999
@@ -25,106 +92,16 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: ss-178.93.212.18-19999
+  name: ss-151.242.20.27-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.18
+  server: 151.242.20.27
   type: ss
-- cipher: aes-256-gcm
-  name: ss-38.99.82.25-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.99.82.25
-  type: ss
-- name: vless-104.26.13.31-8080
-  network: ws
-  port: 8080
-  server: 104.26.13.31
-  servername: ip.sb
-  tls: false
-  type: vless
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  ws-opts:
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-    path: /
-- cipher: aes-256-gcm
-  name: ss-178.93.212.27-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.27
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-178.93.212.198-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.198
-  type: ss
-- name: http-172.64.69.89-443
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: ss-178.93.212.117-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.117
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-178.93.212.36-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.36
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-178.93.212.153-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.153
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-178.93.212.63-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.63
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-176.116.32.9-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.116.32.9
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-51.222.12.127-445
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.12.127
-  type: ss
-- name: vless-104.18.109.147-2052
-  network: ws
-  port: 2052
-  server: 104.18.109.147
-  tls: false
-  type: vless
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  ws-opts:
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-    path: /Telegram-XV2ry2?ed=2048
 - cipher: aes-256-gcm
   name: ss-178.93.231.9-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.231.9
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-151.242.20.27-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.20.27
   type: ss
 - cipher: aes-256-gcm
   name: ss-67.220.74.31-19999
@@ -133,23 +110,17 @@ proxies:
   server: 67.220.74.31
   type: ss
 - cipher: aes-256-gcm
-  name: ss-158.173.4.9-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.4.9
+  name: ss-51.222.12.127-445
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.12.127
   type: ss
-- name: trojan-www.wto.org-8443
-  network: ws
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  port: 8443
-  server: www.wto.org
+- name: http-68.235.56.59-443
+  port: 443
+  server: 68.235.56.59
   skip-cert-verify: true
-  sni: jiangjc.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: jiangjc.pages.dev
-    path: /
+  tls: true
+  type: http
 - alterId: '0'
   cipher: auto
   name: vmess-151.242.20.8-1270
@@ -163,18 +134,6 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- name: vless-www.getlucky.com-443
-  network: ws
-  port: 443
-  server: www.getlucky.com
-  servername: vp60.cc.cd
-  tls: true
-  type: vless
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  ws-opts:
-    headers:
-      Host: vp60.cc.cd
-    path: /Telegram🇨🇳+@WangCai2fp=chrome
 - alterId: 0
   cipher: auto
   name: vmess-176.116.35.17-1270
@@ -187,76 +146,34 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: ss-198.244.202.215-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.202.215
+  name: ss-8.211.174.60-5555
+  password: '123456'
+  port: 5555
+  server: 8.211.174.60
   type: ss
 - cipher: aes-256-gcm
-  name: ss-158.173.134.9-19999
+  name: ss-172.99.190.13-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 158.173.134.9
+  server: 172.99.190.13
   type: ss
 - cipher: aes-256-gcm
-  name: ss-151.241.19.29-19999
+  name: ss-149.7.16.30-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.241.19.29
+  server: 149.7.16.30
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: ss-108.181.122.170-443
-  password: CJmTCCx7Ltud
+  name: ss-66.163.117.245-443
+  password: n87cM0Lv7Y3T
   port: 443
-  server: 108.181.122.170
+  server: 66.163.117.245
   type: ss
 - cipher: aes-256-gcm
-  name: ss-178.92.58.36-19999
+  name: ss-89.222.112.197-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.92.58.36
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-172.99.190.64-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.64
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-198.244.201.129-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.201.129
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-151.241.19.36-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.241.19.36
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-217.217.212.36-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 217.217.212.36
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-158.173.196.73-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.196.73
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-38.109.228.162-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.162
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: ss-82.38.31.46-8080
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 82.38.31.46
+  server: 89.222.112.197
   type: ss
 - name: vless-57.129.131.200-4443
   port: 4443
@@ -265,136 +182,16 @@ proxies:
   type: vless
   uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
 - cipher: aes-256-gcm
-  name: ss-142.202.51.22-19999
+  name: ss-64.204.147.135-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 142.202.51.22
+  server: 64.204.147.135
   type: ss
 - cipher: aes-256-gcm
-  name: ss-64.204.147.81-19999
+  name: ss-178.92.58.36-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.81
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: ss-82.38.31.178-8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.178
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-89.222.112.197-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 89.222.112.197
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: ss-82.38.31.216-8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.216
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: ss-178.83.185.156-8080
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 178.83.185.156
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: ss-82.38.31.198-8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.198
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-82.153.62.18-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.18
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-38.109.228.110-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.110
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-158.173.196.82-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.196.82
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-38.114.120.221-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.221
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-158.173.199.9-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.199.9
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: ss-193.29.139.198-8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 193.29.139.198
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-188.191.111.29-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 188.191.111.29
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-172.99.189.142-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.142
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-158.173.197.18-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.197.18
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-23.166.88.65-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.65
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-57.131.27.21-8388
-  password: itzvpn@321
-  port: 8388
-  server: 57.131.27.21
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: ss-82.38.31.207-8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.207
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-82.153.62.54-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.54
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: ss-82.38.31.201-8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.201
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: ss-82.38.31.181-8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.181
+  server: 178.92.58.36
   type: ss
 - cipher: aes-256-gcm
   name: ss-64.204.147.180-19999
@@ -402,29 +199,41 @@ proxies:
   port: 19999
   server: 64.204.147.180
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: ss-82.38.31.162-443
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 82.38.31.162
-  type: ss
 - cipher: aes-256-gcm
-  name: ss-64.204.147.135-19999
+  name: ss-217.217.212.36-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.135
+  server: 217.217.212.36
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-95.134.118.18-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.134.118.18
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-64.204.147.81-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.81
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-158.173.199.9-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.199.9
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-158.173.196.73-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.196.73
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: ss-82.38.31.213-8080
+  name: ss-82.38.31.201-8080
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.213
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-38.109.228.144-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.144
+  server: 82.38.31.201
   type: ss
 - cipher: aes-256-gcm
   name: ss-151.242.31.108-19999
@@ -433,10 +242,34 @@ proxies:
   server: 151.242.31.108
   type: ss
 - cipher: aes-256-gcm
+  name: ss-158.173.197.18-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.197.18
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-158.173.196.82-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.196.82
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-82.153.62.54-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.54
+  type: ss
+- cipher: aes-256-gcm
   name: ss-167.17.64.22-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-82.153.62.18-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.18
   type: ss
 - cipher: aes-256-gcm
   name: ss-23.162.152.22-19999
@@ -445,34 +278,58 @@ proxies:
   server: 23.162.152.22
   type: ss
 - cipher: aes-256-gcm
-  name: ss-202.50.253.101-19999
+  name: ss-167.17.64.175-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.101
+  server: 167.17.64.175
   type: ss
 - cipher: aes-256-gcm
-  name: ss-202.50.253.119-19999
+  name: ss-167.17.64.27-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.119
+  server: 167.17.64.27
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: ss-82.38.31.181-8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.181
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: ss-193.29.139.198-8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 193.29.139.198
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: ss-82.38.31.162-443
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 443
+  server: 82.38.31.162
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: ss-82.38.31.198-8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.198
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: ss-82.38.31.46-8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 82.38.31.46
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: ss-82.38.31.216-8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.216
   type: ss
 - cipher: aes-256-gcm
-  name: ss-82.153.233.81-19999
+  name: ss-38.109.228.144-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.233.81
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-82.153.233.9-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.233.9
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-79.127.184.118-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.184.118
+  server: 38.109.228.144
   type: ss
 - cipher: aes-256-gcm
   name: ss-38.109.228.210-19999
@@ -481,41 +338,76 @@ proxies:
   server: 38.109.228.210
   type: ss
 - cipher: aes-256-gcm
-  name: ss-167.17.64.87-19999
+  name: ss-38.114.120.191-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.87
+  server: 38.114.120.191
   type: ss
 - cipher: aes-256-gcm
-  name: ss-167.17.64.175-19999
+  name: ss-151.247.44.9-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.175
+  server: 151.247.44.9
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: ss-178.83.185.156-8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 178.83.185.156
   type: ss
 - cipher: aes-256-gcm
-  name: ss-202.50.253.65-19999
+  name: ss-151.241.19.29-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.65
+  server: 151.241.19.29
   type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: ss-82.153.233.63-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.233.63
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-45.159.13.9-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.159.13.9
+- cipher: chacha20-ietf-poly1305
+  name: ss-82.38.31.178-8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.178
   type: ss
 - cipher: aes-256-gcm
-  name: ss-178.94.213.18-19999
+  name: ss-38.109.228.162-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.94.213.18
+  server: 38.109.228.162
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-79.127.184.118-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.118
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-186.190.215.25-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.25
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-186.190.215.177-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.177
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: ss-82.38.31.203-8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.203
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-186.190.215.60-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.60
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-23.166.88.65-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.166.88.65
   type: ss
 - cipher: aes-256-gcm
   name: ss-23.166.88.147-19999
@@ -524,11 +416,96 @@ proxies:
   server: 23.166.88.147
   type: ss
 - cipher: aes-256-gcm
-  name: ss-167.17.64.27-19999
+  name: ss-186.190.215.207-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.27
+  server: 186.190.215.207
   type: ss
+- cipher: aes-256-gcm
+  name: ss-158.173.134.9-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.134.9
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-23.166.88.63-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.166.88.63
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-186.190.215.171-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.171
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-172.99.189.142-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: ss-82.38.31.213-8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.213
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-93.177.115.72-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.72
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-93.177.115.18-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.18
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: ss-108.181.121.170-443
+  password: qItG8SueYQcP
+  port: 443
+  server: 108.181.121.170
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-202.50.253.90-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.90
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-151.241.19.36-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.241.19.36
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-93.177.115.81-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.81
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-93.177.115.45-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.45
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-202.50.253.101-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.101
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-202.50.253.65-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.65
+  type: ss
+  udp: true
 proxy-groups:
 - name: 自动
   type: url-test
@@ -537,86 +514,86 @@ proxy-groups:
   tolerance: 100
   lazy: true
   proxies:
-  - ss-178.93.212.72-19999
-  - ss-216.122.186.45-19999
-  - ss-178.93.212.18-19999
-  - ss-38.99.82.25-19999
-  - vless-104.26.13.31-8080
-  - ss-178.93.212.27-19999
-  - ss-178.93.212.198-19999
   - http-172.64.69.89-443
-  - ss-178.93.212.117-19999
-  - ss-178.93.212.36-19999
-  - ss-178.93.212.153-19999
-  - ss-178.93.212.63-19999
-  - ss-176.116.32.9-19999
-  - ss-51.222.12.127-445
-  - vless-104.18.109.147-2052
-  - ss-178.93.231.9-19999
-  - ss-151.242.20.27-19999
-  - ss-67.220.74.31-19999
   - ss-158.173.4.9-19999
-  - trojan-www.wto.org-8443
+  - ss-176.116.32.9-19999
+  - ss-38.99.82.25-19999
+  - ss-178.93.212.72-19999
+  - ss-178.93.212.18-19999
+  - ss-178.93.212.36-19999
+  - ss-178.93.212.27-19999
+  - ss-178.93.212.117-19999
+  - ss-178.93.212.153-19999
+  - ss-178.93.212.198-19999
+  - ss-178.93.212.63-19999
+  - ss-216.122.186.45-19999
+  - ss-151.242.20.27-19999
+  - ss-178.93.231.9-19999
+  - ss-67.220.74.31-19999
+  - ss-51.222.12.127-445
+  - http-68.235.56.59-443
   - vmess-151.242.20.8-1270
-  - vless-www.getlucky.com-443
   - vmess-176.116.35.17-1270
-  - ss-198.244.202.215-19999
-  - ss-158.173.134.9-19999
-  - ss-151.241.19.29-19999
-  - ss-108.181.122.170-443
-  - ss-178.92.58.36-19999
-  - ss-172.99.190.64-19999
-  - ss-198.244.201.129-19999
-  - ss-151.241.19.36-19999
-  - ss-217.217.212.36-19999
-  - ss-158.173.196.73-19999
-  - ss-38.109.228.162-19999
-  - ss-82.38.31.46-8080
-  - vless-57.129.131.200-4443
-  - ss-142.202.51.22-19999
-  - ss-64.204.147.81-19999
-  - ss-82.38.31.178-8080
+  - ss-8.211.174.60-5555
+  - ss-172.99.190.13-19999
+  - ss-149.7.16.30-19999
+  - ss-66.163.117.245-443
   - ss-89.222.112.197-19999
-  - ss-82.38.31.216-8080
-  - ss-178.83.185.156-8080
-  - ss-82.38.31.198-8080
-  - ss-82.153.62.18-19999
-  - ss-38.109.228.110-19999
-  - ss-158.173.196.82-19999
-  - ss-38.114.120.221-19999
-  - ss-158.173.199.9-19999
-  - ss-193.29.139.198-8080
-  - ss-188.191.111.29-19999
-  - ss-172.99.189.142-19999
-  - ss-158.173.197.18-19999
-  - ss-23.166.88.65-19999
-  - ss-57.131.27.21-8388
-  - ss-82.38.31.207-8080
-  - ss-82.153.62.54-19999
-  - ss-82.38.31.201-8080
-  - ss-82.38.31.181-8080
-  - ss-64.204.147.180-19999
-  - ss-82.38.31.162-443
+  - vless-57.129.131.200-4443
   - ss-64.204.147.135-19999
-  - ss-82.38.31.213-8080
-  - ss-38.109.228.144-19999
+  - ss-178.92.58.36-19999
+  - ss-64.204.147.180-19999
+  - ss-217.217.212.36-19999
+  - ss-95.134.118.18-19999
+  - ss-64.204.147.81-19999
+  - ss-158.173.199.9-19999
+  - ss-158.173.196.73-19999
+  - ss-82.38.31.201-8080
   - ss-151.242.31.108-19999
+  - ss-158.173.197.18-19999
+  - ss-158.173.196.82-19999
+  - ss-82.153.62.54-19999
   - ss-167.17.64.22-19999
+  - ss-82.153.62.18-19999
   - ss-23.162.152.22-19999
-  - ss-202.50.253.101-19999
-  - ss-202.50.253.119-19999
-  - ss-82.153.233.81-19999
-  - ss-82.153.233.9-19999
-  - ss-79.127.184.118-19999
-  - ss-38.109.228.210-19999
-  - ss-167.17.64.87-19999
   - ss-167.17.64.175-19999
-  - ss-202.50.253.65-19999
-  - ss-82.153.233.63-19999
-  - ss-45.159.13.9-19999
-  - ss-178.94.213.18-19999
-  - ss-23.166.88.147-19999
   - ss-167.17.64.27-19999
+  - ss-82.38.31.181-8080
+  - ss-193.29.139.198-8080
+  - ss-82.38.31.162-443
+  - ss-82.38.31.198-8080
+  - ss-82.38.31.46-8080
+  - ss-82.38.31.216-8080
+  - ss-38.109.228.144-19999
+  - ss-38.109.228.210-19999
+  - ss-38.114.120.191-19999
+  - ss-151.247.44.9-19999
+  - ss-178.83.185.156-8080
+  - ss-151.241.19.29-19999
+  - ss-82.38.31.178-8080
+  - ss-38.109.228.162-19999
+  - ss-79.127.184.118-19999
+  - ss-186.190.215.25-19999
+  - ss-186.190.215.177-19999
+  - ss-82.38.31.203-8080
+  - ss-186.190.215.60-19999
+  - ss-23.166.88.65-19999
+  - ss-23.166.88.147-19999
+  - ss-186.190.215.207-19999
+  - ss-158.173.134.9-19999
+  - ss-23.166.88.63-19999
+  - ss-186.190.215.171-19999
+  - ss-172.99.189.142-19999
+  - ss-82.38.31.213-8080
+  - ss-93.177.115.72-19999
+  - ss-93.177.115.18-19999
+  - ss-108.181.121.170-443
+  - ss-202.50.253.90-19999
+  - ss-151.241.19.36-19999
+  - ss-93.177.115.81-19999
+  - ss-93.177.115.45-19999
+  - ss-202.50.253.101-19999
+  - ss-202.50.253.65-19999
 - name: 出口
   type: select
   proxies:
