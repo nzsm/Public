@@ -1,5 +1,5 @@
-# 自动生成 · 2026-12-26 01:24:13 UTC
-# https 专用版：61 个节点，全部通过 SSL 握手 + https 回显，出口在中国境内
+# 自动生成 · 2026-12-26 10:08:01 UTC
+# https 专用版：42 个节点，全部通过 SSL 握手 + https 回显，出口在中国境内
 # 只有两个组：进口后只需点「出口」→「自动」，别的都不用碰
 # 由 cn-proxy-auto 定时任务生成，请勿手工修改
 mixed-port: 7890
@@ -14,54 +14,11 @@ dns:
     - 223.5.5.5
     - 119.29.29.29
 proxies:
-  - name: "A-电信-socks5-221-225-8989"
+  - name: "A-联通-socks5-140-207-10080"
     type: socks5
-    server: 221.225.48.116
-    port: 8989
+    server: 140.207.114.166
+    port: 10080
     udp: true
-  - name: "A-电信-socks5-221-225-8989x"
-    type: socks5
-    server: 221.225.48.68
-    port: 8989
-    udp: true
-  - name: "A-其他-socks5-114-55-1080"
-    type: socks5
-    server: 114.55.168.172
-    port: 1080
-    udp: true
-  - name: "A-其他-socks5-39-106-1080"
-    type: socks5
-    server: 39.106.165.196
-    port: 1080
-    udp: true
-  - name: "A-其他-socks5-47-103-1080"
-    type: socks5
-    server: 47.103.30.64
-    port: 1080
-    udp: true
-  - name: "A-联通-socks5-58-19-1080"
-    type: socks5
-    server: 58.19.233.15
-    port: 1080
-    udp: true
-  - name: "A-联通-http-111-192-8888"
-    type: http
-    server: 111.192.23.33
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-111-192-8888x"
-    type: http
-    server: 111.192.44.13
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-111-192-8888xx"
-    type: http
-    server: 111.192.47.75
-    port: 8888
-    udp: true
-    skip-cert-verify: true
   - name: "A-联通-http-111-196-8888"
     type: http
     server: 111.196.25.0
@@ -82,131 +39,35 @@ proxies:
     skip-cert-verify: true
   - name: "A-联通-http-114-244-8888"
     type: http
-    server: 114.244.209.11
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-114-244-8888x"
-    type: http
-    server: 114.244.212.147
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-114-245-8888"
-    type: http
-    server: 114.245.48.177
+    server: 114.244.211.247
     port: 8888
     udp: true
     skip-cert-verify: true
   - name: "A-联通-http-114-246-8888"
     type: http
-    server: 114.246.194.232
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-114-246-8888x"
-    type: http
-    server: 114.246.194.59
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-114-246-8888xx"
-    type: http
-    server: 114.246.196.176
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-114-246-8888xxx"
-    type: http
-    server: 114.246.196.42
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-114-246-8888xxxx"
-    type: http
     server: 114.246.197.183
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-114-246-8888xxxxx"
-    type: http
-    server: 114.246.197.28
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-114-246-8888xxxxxx"
-    type: http
-    server: 114.246.197.60
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-114-246-8888xxxxxxx"
-    type: http
-    server: 114.246.200.83
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-114-246-8888xxxxxxxx"
-    type: http
-    server: 114.246.201.159
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-114-246-8888xxxxxxxxx"
-    type: http
-    server: 114.246.201.23
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-114-246-8888xxxxxxxxxx"
-    type: http
-    server: 114.246.202.251
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-114-246-8888xxxxxxxxxxx"
-    type: http
-    server: 114.246.205.194
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-114-246-8888xxxxxxxxxxxx"
-    type: http
-    server: 114.246.206.34
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-114-246-8888xxxxxxxxxxxxx"
-    type: http
-    server: 114.246.207.204
     port: 8888
     udp: true
     skip-cert-verify: true
   - name: "A-联通-http-114-249-8888"
     type: http
-    server: 114.249.211.96
+    server: 114.249.225.60
     port: 8888
     udp: true
     skip-cert-verify: true
   - name: "A-联通-http-114-249-8888x"
     type: http
-    server: 114.249.218.115
+    server: 114.249.230.150
     port: 8888
     udp: true
     skip-cert-verify: true
   - name: "A-联通-http-114-249-8888xx"
     type: http
-    server: 114.249.225.60
+    server: 114.249.231.76
     port: 8888
     udp: true
     skip-cert-verify: true
   - name: "A-联通-http-114-249-8888xxx"
-    type: http
-    server: 114.249.230.150
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-114-249-8888xxxx"
     type: http
     server: 114.249.231.77
     port: 8888
@@ -226,74 +87,97 @@ proxies:
     skip-cert-verify: true
   - name: "A-联通-http-123-121-8888xx"
     type: http
+    server: 123.121.123.205
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "A-联通-http-123-121-8888xxx"
+    type: http
+    server: 123.121.133.56
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "A-联通-http-123-121-8888xxxx"
+    type: http
     server: 123.121.133.82
     port: 8888
     udp: true
     skip-cert-verify: true
-  - name: "A-联通-http-114-246-8888xxxxxxxxxxxxxx"
+  - name: "A-联通-http-123-121-8888xxxxx"
+    type: http
+    server: 123.121.96.223
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "A-其他-http-8-130-8080"
+    type: http
+    server: 8.130.74.137
+    port: 8080
+    udp: true
+    skip-cert-verify: true
+  - name: "A-联通-http-111-192-8888"
+    type: http
+    server: 111.192.23.33
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "A-联通-http-111-192-8888x"
+    type: http
+    server: 111.192.44.13
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "A-联通-http-114-246-8888x"
+    type: http
+    server: 114.246.194.59
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "A-联通-http-114-246-8888xx"
+    type: http
+    server: 114.246.194.61
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "A-联通-http-114-246-8888xxx"
     type: http
     server: 114.246.196.225
     port: 8888
     udp: true
     skip-cert-verify: true
-  - name: "A-联通-http-114-246-8888xxxxxxxxxxxxxxx"
+  - name: "A-联通-http-114-246-8888xxxx"
     type: http
-    server: 114.246.197.167
+    server: 114.246.196.42
     port: 8888
     udp: true
     skip-cert-verify: true
-  - name: "A-联通-http-114-246-8888xxxxxxxxxxxxxxxx"
+  - name: "A-联通-http-114-246-8888xxxxx"
     type: http
-    server: 114.246.203.155
+    server: 114.246.206.34
     port: 8888
     udp: true
     skip-cert-verify: true
-  - name: "A-联通-http-114-249-8888xxxxx"
+  - name: "A-联通-http-114-249-8888xxxx"
     type: http
-    server: 114.249.226.67
+    server: 114.249.211.96
     port: 8888
     udp: true
     skip-cert-verify: true
-  - name: "A-联通-http-114-249-8888xxxxxx"
+  - name: "A-联通-http-221-217-9000"
     type: http
-    server: 114.249.231.76
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-123-112-9000"
-    type: http
-    server: 123.112.214.167
+    server: 221.217.55.3
     port: 9000
     udp: true
     skip-cert-verify: true
-  - name: "A-联通-http-123-121-8888xxx"
-    type: http
-    server: 123.121.114.181
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-其他-http-118-31-80"
-    type: http
-    server: 118.31.1.154
-    port: 80
-    udp: true
-    skip-cert-verify: true
-  - name: "A-其他-http-47-103-8080"
-    type: http
-    server: 47.103.30.64
-    port: 8080
-    udp: true
-    skip-cert-verify: true
-  - name: "A-其他-http-58-33-2021"
-    type: http
-    server: 58.33.109.114
-    port: 2021
-    udp: true
-    skip-cert-verify: true
-  - name: "B-其他-socks5-8-137-9080"
+  - name: "B-移动-socks5-221-176-1080"
     type: socks5
-    server: 8.137.127.197
-    port: 9080
+    server: 221.176.85.228
+    port: 1080
+    udp: true
+  - name: "B-移动-socks5-221-176-1080x"
+    type: socks5
+    server: 221.176.85.225
+    port: 1080
     udp: true
   - name: "B-电信-http-59-36-21133"
     type: http
@@ -303,32 +187,26 @@ proxies:
     skip-cert-verify: true
   - name: "B-联通-http-114-245-8888"
     type: http
-    server: 114.245.53.106
+    server: 114.245.227.51
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "B-联通-http-114-246-8888"
+    type: http
+    server: 114.246.193.142
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "B-联通-http-114-246-8888x"
+    type: http
+    server: 114.246.197.28
     port: 8888
     udp: true
     skip-cert-verify: true
   - name: "B-联通-http-114-252-8888"
     type: http
-    server: 114.252.207.231
+    server: 114.252.14.172
     port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "B-联通-http-123-121-8888"
-    type: http
-    server: 123.121.123.205
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "B-联通-http-124-128-8090"
-    type: http
-    server: 124.128.149.84
-    port: 8090
-    udp: true
-    skip-cert-verify: true
-  - name: "B-联通-http-221-217-9000"
-    type: http
-    server: 221.217.55.3
-    port: 9000
     udp: true
     skip-cert-verify: true
   - name: "B-电信-http-58-214-8080"
@@ -337,39 +215,51 @@ proxies:
     port: 8080
     udp: true
     skip-cert-verify: true
-  - name: "B-联通-http-114-246-8888"
+  - name: "B-联通-http-114-245-8888x"
     type: http
-    server: 114.246.197.148
+    server: 114.245.48.177
     port: 8888
     udp: true
     skip-cert-verify: true
-  - name: "B-联通-http-114-246-8888x"
+  - name: "B-联通-http-114-246-8888xx"
     type: http
-    server: 114.246.205.221
+    server: 114.246.192.151
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "B-联通-http-114-246-8888xxx"
+    type: http
+    server: 114.246.197.167
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "B-联通-http-114-246-8888xxxx"
+    type: http
+    server: 114.246.200.83
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "B-联通-http-114-249-8888"
+    type: http
+    server: 114.249.226.67
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "B-联通-http-123-121-8888"
+    type: http
+    server: 123.121.100.126
     port: 8888
     udp: true
     skip-cert-verify: true
   - name: "B-联通-http-123-121-8888x"
     type: http
-    server: 123.121.96.223
+    server: 123.121.96.120
     port: 8888
     udp: true
     skip-cert-verify: true
   - name: "B-其他-http-101-251-8080"
     type: http
     server: 101.251.204.174
-    port: 8080
-    udp: true
-    skip-cert-verify: true
-  - name: "B-其他-http-103-139-7890"
-    type: http
-    server: 103.139.212.87
-    port: 7890
-    udp: true
-    skip-cert-verify: true
-  - name: "B-其他-http-39-106-8080"
-    type: http
-    server: 39.106.165.196
     port: 8080
     udp: true
     skip-cert-verify: true
@@ -380,133 +270,95 @@ proxy-groups:
     interval: 60
     tolerance: 50
     proxies:
-      - "A-电信-socks5-221-225-8989"
-      - "A-电信-socks5-221-225-8989x"
-      - "A-其他-socks5-114-55-1080"
-      - "A-其他-socks5-39-106-1080"
-      - "A-其他-socks5-47-103-1080"
-      - "A-联通-socks5-58-19-1080"
-      - "A-联通-http-111-192-8888"
-      - "A-联通-http-111-192-8888x"
-      - "A-联通-http-111-192-8888xx"
+      - "A-联通-socks5-140-207-10080"
       - "A-联通-http-111-196-8888"
       - "A-联通-http-111-201-8888"
       - "A-联通-http-111-201-8888x"
       - "A-联通-http-114-244-8888"
-      - "A-联通-http-114-244-8888x"
-      - "A-联通-http-114-245-8888"
       - "A-联通-http-114-246-8888"
+      - "A-联通-http-114-249-8888"
+      - "A-联通-http-114-249-8888x"
+      - "A-联通-http-114-249-8888xx"
+      - "A-联通-http-114-249-8888xxx"
+      - "A-联通-http-123-121-8888"
+      - "A-联通-http-123-121-8888x"
+      - "A-联通-http-123-121-8888xx"
+      - "A-联通-http-123-121-8888xxx"
+      - "A-联通-http-123-121-8888xxxx"
+      - "A-联通-http-123-121-8888xxxxx"
+      - "A-其他-http-8-130-8080"
+      - "A-联通-http-111-192-8888"
+      - "A-联通-http-111-192-8888x"
       - "A-联通-http-114-246-8888x"
       - "A-联通-http-114-246-8888xx"
       - "A-联通-http-114-246-8888xxx"
       - "A-联通-http-114-246-8888xxxx"
       - "A-联通-http-114-246-8888xxxxx"
-      - "A-联通-http-114-246-8888xxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxxxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxxxxxxxx"
-      - "A-联通-http-114-249-8888"
-      - "A-联通-http-114-249-8888x"
-      - "A-联通-http-114-249-8888xx"
-      - "A-联通-http-114-249-8888xxx"
       - "A-联通-http-114-249-8888xxxx"
-      - "A-联通-http-123-121-8888"
-      - "A-联通-http-123-121-8888x"
-      - "A-联通-http-123-121-8888xx"
-      - "A-联通-http-114-246-8888xxxxxxxxxxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxxxxxxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxxxxxxxxxxx"
-      - "A-联通-http-114-249-8888xxxxx"
-      - "A-联通-http-114-249-8888xxxxxx"
-      - "A-联通-http-123-112-9000"
-      - "A-联通-http-123-121-8888xxx"
-      - "A-其他-http-118-31-80"
-      - "A-其他-http-47-103-8080"
-      - "A-其他-http-58-33-2021"
-      - "B-其他-socks5-8-137-9080"
+      - "A-联通-http-221-217-9000"
+      - "B-移动-socks5-221-176-1080"
+      - "B-移动-socks5-221-176-1080x"
       - "B-电信-http-59-36-21133"
       - "B-联通-http-114-245-8888"
-      - "B-联通-http-114-252-8888"
-      - "B-联通-http-123-121-8888"
-      - "B-联通-http-124-128-8090"
-      - "B-联通-http-221-217-9000"
-      - "B-电信-http-58-214-8080"
       - "B-联通-http-114-246-8888"
       - "B-联通-http-114-246-8888x"
+      - "B-联通-http-114-252-8888"
+      - "B-电信-http-58-214-8080"
+      - "B-联通-http-114-245-8888x"
+      - "B-联通-http-114-246-8888xx"
+      - "B-联通-http-114-246-8888xxx"
+      - "B-联通-http-114-246-8888xxxx"
+      - "B-联通-http-114-249-8888"
+      - "B-联通-http-123-121-8888"
       - "B-联通-http-123-121-8888x"
       - "B-其他-http-101-251-8080"
-      - "B-其他-http-103-139-7890"
-      - "B-其他-http-39-106-8080"
       - DIRECT
   - name: "出口"
     type: select
     proxies:
       - "自动"
-      - "A-电信-socks5-221-225-8989"
-      - "A-电信-socks5-221-225-8989x"
-      - "A-其他-socks5-114-55-1080"
-      - "A-其他-socks5-39-106-1080"
-      - "A-其他-socks5-47-103-1080"
-      - "A-联通-socks5-58-19-1080"
-      - "A-联通-http-111-192-8888"
-      - "A-联通-http-111-192-8888x"
-      - "A-联通-http-111-192-8888xx"
+      - "A-联通-socks5-140-207-10080"
       - "A-联通-http-111-196-8888"
       - "A-联通-http-111-201-8888"
       - "A-联通-http-111-201-8888x"
       - "A-联通-http-114-244-8888"
-      - "A-联通-http-114-244-8888x"
-      - "A-联通-http-114-245-8888"
       - "A-联通-http-114-246-8888"
+      - "A-联通-http-114-249-8888"
+      - "A-联通-http-114-249-8888x"
+      - "A-联通-http-114-249-8888xx"
+      - "A-联通-http-114-249-8888xxx"
+      - "A-联通-http-123-121-8888"
+      - "A-联通-http-123-121-8888x"
+      - "A-联通-http-123-121-8888xx"
+      - "A-联通-http-123-121-8888xxx"
+      - "A-联通-http-123-121-8888xxxx"
+      - "A-联通-http-123-121-8888xxxxx"
+      - "A-其他-http-8-130-8080"
+      - "A-联通-http-111-192-8888"
+      - "A-联通-http-111-192-8888x"
       - "A-联通-http-114-246-8888x"
       - "A-联通-http-114-246-8888xx"
       - "A-联通-http-114-246-8888xxx"
       - "A-联通-http-114-246-8888xxxx"
       - "A-联通-http-114-246-8888xxxxx"
-      - "A-联通-http-114-246-8888xxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxxxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxxxxxxxx"
-      - "A-联通-http-114-249-8888"
-      - "A-联通-http-114-249-8888x"
-      - "A-联通-http-114-249-8888xx"
-      - "A-联通-http-114-249-8888xxx"
       - "A-联通-http-114-249-8888xxxx"
-      - "A-联通-http-123-121-8888"
-      - "A-联通-http-123-121-8888x"
-      - "A-联通-http-123-121-8888xx"
-      - "A-联通-http-114-246-8888xxxxxxxxxxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxxxxxxxxxx"
-      - "A-联通-http-114-246-8888xxxxxxxxxxxxxxxx"
-      - "A-联通-http-114-249-8888xxxxx"
-      - "A-联通-http-114-249-8888xxxxxx"
-      - "A-联通-http-123-112-9000"
-      - "A-联通-http-123-121-8888xxx"
-      - "A-其他-http-118-31-80"
-      - "A-其他-http-47-103-8080"
-      - "A-其他-http-58-33-2021"
-      - "B-其他-socks5-8-137-9080"
+      - "A-联通-http-221-217-9000"
+      - "B-移动-socks5-221-176-1080"
+      - "B-移动-socks5-221-176-1080x"
       - "B-电信-http-59-36-21133"
       - "B-联通-http-114-245-8888"
-      - "B-联通-http-114-252-8888"
-      - "B-联通-http-123-121-8888"
-      - "B-联通-http-124-128-8090"
-      - "B-联通-http-221-217-9000"
-      - "B-电信-http-58-214-8080"
       - "B-联通-http-114-246-8888"
       - "B-联通-http-114-246-8888x"
+      - "B-联通-http-114-252-8888"
+      - "B-电信-http-58-214-8080"
+      - "B-联通-http-114-245-8888x"
+      - "B-联通-http-114-246-8888xx"
+      - "B-联通-http-114-246-8888xxx"
+      - "B-联通-http-114-246-8888xxxx"
+      - "B-联通-http-114-249-8888"
+      - "B-联通-http-123-121-8888"
       - "B-联通-http-123-121-8888x"
       - "B-其他-http-101-251-8080"
-      - "B-其他-http-103-139-7890"
-      - "B-其他-http-39-106-8080"
       - DIRECT
 rules:
   - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
