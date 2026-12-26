@@ -11,11 +11,106 @@ dns:
   - 223.5.5.5
   - 119.29.29.29
 proxies:
+- name: ss-38.86.135.39-19999
+  server: 38.86.135.39
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - cipher: aes-256-gcm
-  name: ss-178.93.212.36-19999
+  name: ss-216.106.176.112-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.36
+  server: 216.106.176.112
+  type: ss
+- name: vmess-38.86.135.39-1270
+  server: 38.86.135.39
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: hysteria2-209.50.228.248-2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: 2443
+  server: 209.50.228.248
+  skip-cert-verify: false
+  sni: ma2.freeguard.org
+  tls: false
+  type: hysteria2
+- name: http-3.224.225.34-443
+  port: 443
+  server: 3.224.225.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: http-172.64.68.89-443
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: ss-38.99.82.25-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.99.82.25
+  type: ss
+- name: http-172.64.69.89-443
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: ss-188.208.49.18-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 188.208.49.18
+  type: ss
+- name: http-162.217.114.50-443
+  port: 443
+  server: 162.217.114.50
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: ss-176.116.32.9-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.116.32.9
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-178.93.212.117-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.117
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-178.93.212.198-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.198
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-178.93.212.18-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.18
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-178.93.212.63-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.63
   type: ss
 - cipher: aes-256-gcm
   name: ss-178.93.212.72-19999
@@ -29,57 +124,6 @@ proxies:
   port: 19999
   server: 216.122.186.45
   type: ss
-- name: http-23.133.176.14-443
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: ss-178.93.212.63-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.63
-  type: ss
-- name: http-172.64.69.89-443
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: ss-178.93.212.18-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.18
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-178.93.212.117-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.117
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-216.106.176.112-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 216.106.176.112
-  type: ss
-- name: http-172.64.68.89-443
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: ss-178.93.212.153-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.153
-  type: ss
 - cipher: aes-256-gcm
   name: ss-178.93.212.27-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -87,86 +131,28 @@ proxies:
   server: 178.93.212.27
   type: ss
 - cipher: aes-256-gcm
-  name: ss-178.93.212.198-19999
+  name: ss-178.93.212.153-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.198
+  server: 178.93.212.153
   type: ss
-- cipher: aes-256-gcm
-  name: ss-176.116.32.9-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.116.32.9
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-188.208.49.18-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 188.208.49.18
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-66.163.114.246-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 66.163.114.246
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-151.242.20.27-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.20.27
-  type: ss
-- name: vless-152.67.255.223-443
-  server: 152.67.255.223
-  port: 443
-  type: vless
-  uuid: 21c3e20d-f0e2-4d6c-b489-bc8801686fed
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.67.255.223
-  udp: true
-- name: http-3.224.225.34-443
-  port: 443
-  server: 3.224.225.34
+- alterId: 0
+  cipher: auto
+  name: vmess-188.208.49.15-11371
+  port: 11371
+  server: 188.208.49.15
+  servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
-  type: http
+  type: vmess
   udp: true
-- name: vless-192.9.150.46-443
-  network: ws
-  port: 443
-  server: 192.9.150.46
-  tls: false
-  type: vless
-  udp: true
-  uuid: ac1b5675-ee9a-4501-82e9-49f1944d7aa0
-  ws-opts:
-    headers:
-      Host: 192.9.150.46
-    path: /
-- name: hysteria2-209.50.228.248-2443
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  port: 2443
-  server: 209.50.228.248
-  skip-cert-verify: false
-  sni: ma2.freeguard.org
-  tls: false
-  type: hysteria2
-- name: vless-146.235.213.231-8443
-  server: 146.235.213.231
-  port: 8443
-  type: vless
-  uuid: 1a7bd342-f410-4d08-bd52-124ac97f01df
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 146.235.213.231
-  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: ss-178.93.212.36-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.36
+  type: ss
 - alterId: 0
   cipher: auto
   name: vmess-188.208.49.6-11371
@@ -183,286 +169,37 @@ proxies:
   port: 19999
   server: 67.220.74.31
   type: ss
-- alterId: 0
-  cipher: auto
-  name: vmess-188.208.49.15-11371
-  port: 11371
-  server: 188.208.49.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: vless-209.141.46.247-8443
-  network: ws
-  port: 8443
-  server: 209.141.46.247
-  tls: false
-  type: vless
-  udp: true
-  uuid: 9b5d497d-06fd-4a0a-b4de-650d1a21e384
-  ws-opts:
-    headers:
-      Host: 209.141.46.247
-    path: /
-- name: http-64.98.50.100-443
+- name: http-23.133.176.14-443
   port: 443
-  server: 64.98.50.100
+  server: 23.133.176.14
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- name: http-142.44.210.129-443
+  port: 443
+  server: 142.44.210.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: ss-151.242.20.27-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.20.27
+  type: ss
 - cipher: aes-256-gcm
   name: ss-158.173.4.9-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.4.9
   type: ss
-- alterId: 0
-  cipher: auto
-  name: vmess-151.242.20.26-1270
-  port: 1270
-  server: 151.242.20.26
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: http-137.175.22.52-443
-  port: 443
-  server: 137.175.22.52
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: http-162.243.146.243-443
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 162.243.146.243
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: testuser1
-- name: http-138.199.35.202-9002
-  password: None
-  port: 9002
-  server: 138.199.35.202
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: http-138.199.35.210-9002
-  password: 'null'
-  port: 9002
-  server: 138.199.35.210
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: http-138.199.35.217-9002
-  password: None
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
 - cipher: aes-256-gcm
-  name: ss-158.173.134.9-19999
+  name: ss-66.163.114.246-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 158.173.134.9
-  type: ss
-- name: http-138.199.35.208-9002
-  password: 'null'
-  port: 9002
-  server: 138.199.35.208
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: http-138.199.35.220-9002
-  password: 'null'
-  port: 9002
-  server: 138.199.35.220
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: http-138.199.35.213-9002
-  port: 9002
-  server: 138.199.35.213
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: http-138.199.35.212-9002
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: http-138.199.35.197-9002
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: ss-149.7.16.66-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.7.16.66
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-178.92.58.36-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.92.58.36
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-198.244.202.215-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.202.215
-  type: ss
-- name: vless-57.129.131.200-4443
-  port: 4443
-  server: 57.129.131.200
-  tls: false
-  type: vless
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-- name: http-138.199.35.209-9002
-  password: None
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: http-138.199.35.218-9002
-  password: None
-  port: 9002
-  server: 138.199.35.218
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: http-138.199.35.200-9002
-  password: None
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: http-138.199.35.215-9002
-  password: None
-  port: 9002
-  server: 138.199.35.215
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: http-138.199.35.204-9002
-  port: 9002
-  server: 138.199.35.204
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: http-fan.365747.xyz-443
-  port: 443
-  server: fan.365747.xyz
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: bnVsbDpudWxs
-- name: http-138.199.35.195-9002
-  password: None
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: http-138.199.35.214-9002
-  password: 'null'
-  port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: http-138.199.35.203-9002
-  port: 9002
-  server: 138.199.35.203
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: ss-38.114.120.221-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.221
-  type: ss
-- name: http-138.199.35.206-9002
-  password: 'null'
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: http-138.199.35.198-9002
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: ss-217.217.212.54-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 217.217.212.54
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-172.99.190.149-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.149
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-142.202.51.22-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 142.202.51.22
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-167.17.64.22-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.22
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-38.114.120.191-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.191
+  server: 66.163.114.246
   type: ss
 - name: vless-45.61.188.158-8443
   network: ws
@@ -476,17 +213,136 @@ proxies:
     headers:
       Host: 45.61.188.158
     path: /
+- alterId: 0
+  cipher: auto
+  name: vmess-151.242.20.26-1270
+  port: 1270
+  server: 151.242.20.26
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: ss-158.173.134.9-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.134.9
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-198.244.201.129-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.201.129
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-198.244.202.215-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.202.215
+  type: ss
+- name: vless-152.67.255.223-443
+  server: 152.67.255.223
+  port: 443
+  type: vless
+  uuid: 21c3e20d-f0e2-4d6c-b489-bc8801686fed
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.67.255.223
+  udp: true
+- name: vless-146.235.213.231-8443
+  server: 146.235.213.231
+  port: 8443
+  type: vless
+  uuid: 1a7bd342-f410-4d08-bd52-124ac97f01df
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 146.235.213.231
+  udp: true
+- name: vless-57.129.131.200-4443
+  port: 4443
+  server: 57.129.131.200
+  tls: false
+  type: vless
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+- cipher: aes-256-gcm
+  name: ss-38.114.120.221-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.221
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-185.176.206.9-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.176.206.9
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-172.99.190.149-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.149
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-178.92.58.36-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.92.58.36
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-158.173.196.82-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.196.82
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-38.114.120.191-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.191
+  type: ss
 - cipher: aes-256-gcm
   name: ss-217.217.212.36-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 217.217.212.36
   type: ss
+- name: vless-209.141.46.247-8443
+  network: ws
+  port: 8443
+  server: 209.141.46.247
+  tls: false
+  type: vless
+  udp: true
+  uuid: 9b5d497d-06fd-4a0a-b4de-650d1a21e384
+  ws-opts:
+    headers:
+      Host: 209.141.46.247
+    path: /
 - cipher: aes-256-gcm
-  name: ss-82.153.62.54-19999
+  name: ss-158.173.199.9-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.62.54
+  server: 158.173.199.9
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-64.204.147.135-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.135
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-64.204.147.180-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.180
   type: ss
 - cipher: aes-256-gcm
   name: ss-82.153.62.99-19999
@@ -495,28 +351,76 @@ proxies:
   server: 82.153.62.99
   type: ss
 - cipher: aes-256-gcm
-  name: ss-23.162.152.22-19999
+  name: ss-172.99.190.13-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.162.152.22
+  server: 172.99.190.13
   type: ss
 - cipher: aes-256-gcm
-  name: ss-158.173.196.82-19999
+  name: ss-142.202.51.22-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 158.173.196.82
+  server: 142.202.51.22
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: ss-82.38.31.203-8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.203
+- cipher: aes-256-gcm
+  name: ss-217.217.212.54-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 217.217.212.54
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-82.153.62.18-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.18
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-158.173.197.18-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.197.18
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-172.99.190.64-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.64
+  type: ss
+- cipher: aes-128-gcm
+  name: ss-141.98.101.178-443
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.178
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-82.153.62.54-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.54
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-158.173.196.73-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.196.73
   type: ss
 - cipher: aes-256-gcm
   name: ss-82.153.62.145-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.145
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-95.177.109.35-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.177.109.35
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-64.204.147.81-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.81
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: ss-66.163.117.245-443
@@ -530,23 +434,26 @@ proxies:
   port: 19999
   server: 89.222.112.197
   type: ss
+- name: http-138.199.35.215-9002
+  password: None
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: http-138.199.35.213-9002
+  port: 9002
+  server: 138.199.35.213
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - cipher: aes-256-gcm
-  name: ss-82.153.233.9-19999
+  name: ss-167.17.64.22-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.233.9
-  type: ss
-- cipher: aes-128-gcm
-  name: ss-141.98.101.178-443
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.178
-  type: ss
-- cipher: aes-256-gcm
-  name: ss-158.173.199.9-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.199.9
+  server: 167.17.64.22
   type: ss
 - name: http-138.199.35.216-9002
   password: None
@@ -557,36 +464,103 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- cipher: aes-256-gcm
-  name: ss-188.191.111.29-19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 188.191.111.29
-  type: ss
 - cipher: chacha20-ietf-poly1305
-  name: ss-82.38.31.213-8080
+  name: ss-82.38.31.203-8080
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.213
+  server: 82.38.31.203
   type: ss
-- name: http-138.199.35.196-9002
+- cipher: aes-256-gcm
+  name: ss-82.153.233.63-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.233.63
+  type: ss
+- name: http-138.199.35.218-9002
+  password: None
   port: 9002
-  server: 138.199.35.196
+  server: 138.199.35.218
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: http-138.199.35.202-9002
+  password: None
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: http-138.199.35.217-9002
+  password: None
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: http-138.199.35.206-9002
+  password: 'null'
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- cipher: aes-256-gcm
+  name: ss-178.94.213.18-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.94.213.18
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-79.127.184.118-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.118
+  type: ss
+- cipher: aes-256-gcm
+  name: ss-172.99.189.142-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
+  type: ss
+- name: http-138.199.35.207-9002
+  password: None
+  port: 9002
+  server: 138.199.35.207
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - cipher: aes-256-gcm
-  name: ss-167.17.64.27-19999
+  name: ss-79.127.184.75-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.27
+  server: 79.127.184.75
   type: ss
 - cipher: aes-256-gcm
-  name: ss-95.177.109.35-19999
+  name: ss-23.162.152.22-19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 95.177.109.35
+  server: 23.162.152.22
+  type: ss
+- name: http-138.199.35.200-9002
+  password: None
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: ss-82.153.233.81-19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.233.81
   type: ss
 proxy-groups:
 - name: 自动
@@ -596,86 +570,86 @@ proxy-groups:
   tolerance: 100
   lazy: true
   proxies:
-  - ss-178.93.212.36-19999
+  - ss-38.86.135.39-19999
+  - ss-216.106.176.112-19999
+  - vmess-38.86.135.39-1270
+  - hysteria2-209.50.228.248-2443
+  - http-3.224.225.34-443
+  - http-172.64.68.89-443
+  - ss-38.99.82.25-19999
+  - http-172.64.69.89-443
+  - ss-188.208.49.18-19999
+  - http-162.217.114.50-443
+  - ss-176.116.32.9-19999
+  - ss-178.93.212.117-19999
+  - ss-178.93.212.198-19999
+  - ss-178.93.212.18-19999
+  - ss-178.93.212.63-19999
   - ss-178.93.212.72-19999
   - ss-216.122.186.45-19999
-  - http-23.133.176.14-443
-  - ss-178.93.212.63-19999
-  - http-172.64.69.89-443
-  - ss-178.93.212.18-19999
-  - ss-178.93.212.117-19999
-  - ss-216.106.176.112-19999
-  - http-172.64.68.89-443
-  - ss-178.93.212.153-19999
   - ss-178.93.212.27-19999
-  - ss-178.93.212.198-19999
-  - ss-176.116.32.9-19999
-  - ss-188.208.49.18-19999
-  - ss-66.163.114.246-19999
-  - ss-151.242.20.27-19999
-  - vless-152.67.255.223-443
-  - http-3.224.225.34-443
-  - vless-192.9.150.46-443
-  - hysteria2-209.50.228.248-2443
-  - vless-146.235.213.231-8443
+  - ss-178.93.212.153-19999
+  - vmess-188.208.49.15-11371
+  - ss-178.93.212.36-19999
   - vmess-188.208.49.6-11371
   - ss-67.220.74.31-19999
-  - vmess-188.208.49.15-11371
-  - vless-209.141.46.247-8443
-  - http-64.98.50.100-443
+  - http-23.133.176.14-443
+  - http-142.44.210.129-443
+  - ss-151.242.20.27-19999
   - ss-158.173.4.9-19999
-  - vmess-151.242.20.26-1270
-  - http-137.175.22.52-443
-  - http-162.243.146.243-443
-  - http-138.199.35.202-9002
-  - http-138.199.35.210-9002
-  - http-138.199.35.217-9002
-  - ss-158.173.134.9-19999
-  - http-138.199.35.208-9002
-  - http-138.199.35.220-9002
-  - http-138.199.35.213-9002
-  - http-138.199.35.212-9002
-  - http-138.199.35.197-9002
-  - ss-149.7.16.66-19999
-  - ss-178.92.58.36-19999
-  - ss-198.244.202.215-19999
-  - vless-57.129.131.200-4443
-  - http-138.199.35.209-9002
-  - http-138.199.35.218-9002
-  - http-138.199.35.200-9002
-  - http-138.199.35.215-9002
-  - http-138.199.35.204-9002
-  - http-fan.365747.xyz-443
-  - http-138.199.35.195-9002
-  - http-138.199.35.214-9002
-  - http-138.199.35.203-9002
-  - ss-38.114.120.221-19999
-  - http-138.199.35.206-9002
-  - http-138.199.35.198-9002
-  - ss-217.217.212.54-19999
-  - ss-172.99.190.149-19999
-  - ss-142.202.51.22-19999
-  - ss-167.17.64.22-19999
-  - ss-38.114.120.191-19999
+  - ss-66.163.114.246-19999
   - vless-45.61.188.158-8443
-  - ss-217.217.212.36-19999
-  - ss-82.153.62.54-19999
-  - ss-82.153.62.99-19999
-  - ss-23.162.152.22-19999
+  - vmess-151.242.20.26-1270
+  - ss-158.173.134.9-19999
+  - ss-198.244.201.129-19999
+  - ss-198.244.202.215-19999
+  - vless-152.67.255.223-443
+  - vless-146.235.213.231-8443
+  - vless-57.129.131.200-4443
+  - ss-38.114.120.221-19999
+  - ss-185.176.206.9-19999
+  - ss-172.99.190.149-19999
+  - ss-178.92.58.36-19999
   - ss-158.173.196.82-19999
-  - ss-82.38.31.203-8080
+  - ss-38.114.120.191-19999
+  - ss-217.217.212.36-19999
+  - vless-209.141.46.247-8443
+  - ss-158.173.199.9-19999
+  - ss-64.204.147.135-19999
+  - ss-64.204.147.180-19999
+  - ss-82.153.62.99-19999
+  - ss-172.99.190.13-19999
+  - ss-142.202.51.22-19999
+  - ss-217.217.212.54-19999
+  - ss-82.153.62.18-19999
+  - ss-158.173.197.18-19999
+  - ss-172.99.190.64-19999
+  - ss-141.98.101.178-443
+  - ss-82.153.62.54-19999
+  - ss-158.173.196.73-19999
   - ss-82.153.62.145-19999
+  - ss-95.177.109.35-19999
+  - ss-64.204.147.81-19999
   - ss-66.163.117.245-443
   - ss-89.222.112.197-19999
-  - ss-82.153.233.9-19999
-  - ss-141.98.101.178-443
-  - ss-158.173.199.9-19999
+  - http-138.199.35.215-9002
+  - http-138.199.35.213-9002
+  - ss-167.17.64.22-19999
   - http-138.199.35.216-9002
-  - ss-188.191.111.29-19999
-  - ss-82.38.31.213-8080
-  - http-138.199.35.196-9002
-  - ss-167.17.64.27-19999
-  - ss-95.177.109.35-19999
+  - ss-82.38.31.203-8080
+  - ss-82.153.233.63-19999
+  - http-138.199.35.218-9002
+  - http-138.199.35.202-9002
+  - http-138.199.35.217-9002
+  - http-138.199.35.206-9002
+  - ss-178.94.213.18-19999
+  - ss-79.127.184.118-19999
+  - ss-172.99.189.142-19999
+  - http-138.199.35.207-9002
+  - ss-79.127.184.75-19999
+  - ss-23.162.152.22-19999
+  - http-138.199.35.200-9002
+  - ss-82.153.233.81-19999
 - name: 出口
   type: select
   proxies:
