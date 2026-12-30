@@ -1,18 +1,5 @@
  "kept": 80,
  "by_type": {
-  "ss": 72,
-  "vless": 4,
-  "http": 1,
-  "trojan": 1,
-  "vmess": 2
- }
-}
-2026-12-24T10:51:49Z {
- "generated": "2026-12-24T10:32:19Z",
- "tested": 284,
- "alive": 183,
- "kept": 80,
- "by_type": {
   "http": 2,
   "ss": 75,
   "vmess": 2,
@@ -196,5 +183,18 @@
   "ss": 51,
   "hysteria2": 3,
   "vless": 2
+ }
+}
+2026-12-30T06:35:53Z {
+ "generated": "2026-12-30T06:29:03Z",
+ "tested": 466,
+ "alive": 326,
+ "kept": 80,
+ "by_type": {
+  "vless": 4,
+  "http": 34,
+  "ss": 39,
+  "hysteria2": 2,
+  "socks5": 1
  }
 }
