@@ -1,7 +1,7 @@
 # ============================================================
 # 国内出口 · 电信+联通专用池（移动及其他运营商全部剔除）
 # 自动更新：GitHub Actions 每 3 小时重跑一次，只留真能走 https 的
-# 生成时间 2026-12-30 06:35:53，本轮测 2975 个，存活 18 个
+# 生成时间 2026-12-30 17:10:06，本轮测 2962 个，存活 1 个
 # 用法：导入 → 「出口」选「国内自动」
 # ============================================================
 
@@ -21,109 +21,9 @@ dns:
     - 223.6.6.6
 
 proxies:
-  - name: "电信-49.87.220.47"
-    type: socks5
-    server: 49.87.220.47
-    port: 8989
-    udp: true
-  - name: "电信-222.184.87.224"
-    type: socks5
-    server: 222.184.87.224
-    port: 8989
-    udp: true
-  - name: "联通-114.244.211.247"
-    type: http
-    server: 114.244.211.247
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.245.227.51"
-    type: http
-    server: 114.245.227.51
-    port: 8888
-    udp: true
-    skip-cert-verify: true
   - name: "联通-114.245.48.177"
     type: http
     server: 114.245.48.177
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.245.53.106"
-    type: http
-    server: 114.245.53.106
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.246.193.142"
-    type: http
-    server: 114.246.193.142
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.246.194.232"
-    type: http
-    server: 114.246.194.232
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.246.196.42"
-    type: http
-    server: 114.246.196.42
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.246.197.167"
-    type: http
-    server: 114.246.197.167
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.246.200.186"
-    type: http
-    server: 114.246.200.186
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.246.206.34"
-    type: http
-    server: 114.246.206.34
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.246.194.159"
-    type: http
-    server: 114.246.194.159
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.249.211.96"
-    type: http
-    server: 114.249.211.96
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-123.58.39.60"
-    type: http
-    server: 123.58.39.60
-    port: 1080
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.246.201.159"
-    type: http
-    server: 114.246.201.159
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.246.201.79"
-    type: http
-    server: 114.246.201.79
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.246.205.194"
-    type: http
-    server: 114.246.205.194
     port: 8888
     udp: true
     skip-cert-verify: true
@@ -134,47 +34,13 @@ proxy-groups:
     url: "https://www.baidu.com/"
     interval: 60
     proxies:
-      - "电信-49.87.220.47"
-      - "电信-222.184.87.224"
-      - "联通-114.244.211.247"
-      - "联通-114.245.227.51"
       - "联通-114.245.48.177"
-      - "联通-114.245.53.106"
-      - "联通-114.246.193.142"
-      - "联通-114.246.194.232"
-      - "联通-114.246.196.42"
-      - "联通-114.246.197.167"
-      - "联通-114.246.200.186"
-      - "联通-114.246.206.34"
-      - "联通-114.246.194.159"
-      - "联通-114.249.211.96"
-      - "联通-123.58.39.60"
-      - "联通-114.246.201.159"
-      - "联通-114.246.201.79"
-      - "联通-114.246.205.194"
 
   - name: "出口"
     type: select
     proxies:
       - "国内自动"
-      - "电信-49.87.220.47"
-      - "电信-222.184.87.224"
-      - "联通-114.244.211.247"
-      - "联通-114.245.227.51"
       - "联通-114.245.48.177"
-      - "联通-114.245.53.106"
-      - "联通-114.246.193.142"
-      - "联通-114.246.194.232"
-      - "联通-114.246.196.42"
-      - "联通-114.246.197.167"
-      - "联通-114.246.200.186"
-      - "联通-114.246.206.34"
-      - "联通-114.246.194.159"
-      - "联通-114.249.211.96"
-      - "联通-123.58.39.60"
-      - "联通-114.246.201.159"
-      - "联通-114.246.201.79"
-      - "联通-114.246.205.194"
       - DIRECT
 
 rules:
