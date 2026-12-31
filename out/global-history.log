@@ -1,16 +1,4 @@
  "by_type": {
-  "vmess": 7,
-  "ss": 65,
-  "http": 1,
-  "vless": 7
- }
-}
-2026-12-25T19:06:10Z {
- "generated": "2026-12-25T18:54:04Z",
- "tested": 451,
- "alive": 338,
- "kept": 80,
- "by_type": {
   "vmess": 10,
   "http": 13,
   "ss": 54,
@@ -196,5 +184,17 @@
   "http": 20,
   "hysteria2": 1,
   "vless": 3
+ }
+}
+2026-12-31T17:25:56Z {
+ "generated": "2026-12-31T17:20:33Z",
+ "tested": 427,
+ "alive": 280,
+ "kept": 80,
+ "by_type": {
+  "ss": 58,
+  "http": 18,
+  "hysteria2": 2,
+  "vless": 2
  }
 }
