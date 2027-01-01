@@ -1,5 +1,5 @@
-# 自动生成 · 2027-01-01 06:59:02 UTC
-# https 专用版：21 个节点，全部通过 SSL 握手 + https 回显，出口在中国境内
+# 自动生成 · 2027-01-01 17:30:36 UTC
+# https 专用版：16 个节点，全部通过 SSL 握手 + https 回显，出口在中国境内
 # 只有两个组：进口后只需点「出口」→「自动」，别的都不用碰
 # 由 cn-proxy-auto 定时任务生成，请勿手工修改
 mixed-port: 7890
@@ -14,14 +14,24 @@ dns:
     - 223.5.5.5
     - 119.29.29.29
 proxies:
+  - name: "A-电信-socks5-180-125-8989"
+    type: socks5
+    server: 180.125.38.184
+    port: 8989
+    udp: true
+  - name: "A-其他-socks5-114-55-1080"
+    type: socks5
+    server: 114.55.168.172
+    port: 1080
+    udp: true
   - name: "A-其他-socks5-39-106-1080"
     type: socks5
-    server: 39.106.170.168
+    server: 39.106.165.196
     port: 1080
     udp: true
   - name: "A-其他-socks5-39-106-1080x"
     type: socks5
-    server: 39.106.165.196
+    server: 39.106.170.168
     port: 1080
     udp: true
   - name: "A-其他-socks5-47-103-1080"
@@ -29,88 +39,52 @@ proxies:
     server: 47.103.30.64
     port: 1080
     udp: true
-  - name: "A-联通-http-114-246-8888"
+  - name: "A-其他-http-47-104-21056"
     type: http
-    server: 114.246.205.194
+    server: 47.104.170.144
+    port: 21056
+    udp: true
+    skip-cert-verify: true
+  - name: "B-电信-http-113-142-8088"
+    type: http
+    server: 113.142.152.75
+    port: 8088
+    udp: true
+    skip-cert-verify: true
+  - name: "B-电信-http-58-214-8080"
+    type: http
+    server: 58.214.243.92
+    port: 8080
+    udp: true
+    skip-cert-verify: true
+  - name: "B-联通-http-114-246-8888"
+    type: http
+    server: 114.246.200.186
     port: 8888
     udp: true
     skip-cert-verify: true
-  - name: "A-联通-http-114-249-8888"
+  - name: "B-联通-http-114-246-8888x"
     type: http
-    server: 114.249.230.150
+    server: 114.246.200.83
     port: 8888
     udp: true
     skip-cert-verify: true
-  - name: "A-联通-http-114-249-8888x"
-    type: http
-    server: 114.249.231.77
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-联通-http-222-128-8888"
+  - name: "B-联通-http-222-128-8888"
     type: http
     server: 222.128.168.101
     port: 8888
     udp: true
     skip-cert-verify: true
-  - name: "A-联通-http-123-121-8888"
-    type: http
-    server: 123.121.73.146
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "A-移动-http-211-95-45046"
-    type: http
-    server: 211.95.152.50
-    port: 45046
-    udp: true
-    skip-cert-verify: true
-  - name: "A-其他-http-101-251-8080"
+  - name: "B-其他-http-101-251-8080"
     type: http
     server: 101.251.204.174
     port: 8080
     udp: true
     skip-cert-verify: true
-  - name: "A-其他-http-62-234-3128"
+  - name: "B-其他-http-118-31-80"
     type: http
-    server: 62.234.206.73
-    port: 3128
-    udp: true
-    skip-cert-verify: true
-  - name: "B-其他-socks5-8-137-9080"
-    type: socks5
-    server: 8.137.127.197
-    port: 9080
-    udp: true
-  - name: "B-电信-socks5-120-133-44170"
-    type: socks5
-    server: 120.133.82.62
-    port: 44170
-    udp: true
-  - name: "B-电信-socks5-120-133-44226"
-    type: socks5
-    server: 120.133.82.62
-    port: 44226
-    udp: true
-  - name: "B-联通-socks5-120-133-44013"
-    type: socks5
-    server: 120.133.82.62
-    port: 44013
-    udp: true
-  - name: "B-联通-socks5-120-133-44034"
-    type: socks5
-    server: 120.133.82.62
-    port: 44034
-    udp: true
-  - name: "B-移动-socks5-221-176-1080"
-    type: socks5
-    server: 221.176.85.235
-    port: 1080
-    udp: true
-  - name: "B-电信-http-183-240-18080"
-    type: http
-    server: 183.240.196.54
-    port: 18080
+    server: 118.31.1.154
+    port: 80
     udp: true
     skip-cert-verify: true
   - name: "B-其他-http-39-106-8080"
@@ -138,24 +112,19 @@ proxy-groups:
     interval: 60
     tolerance: 50
     proxies:
+      - "A-电信-socks5-180-125-8989"
+      - "A-其他-socks5-114-55-1080"
       - "A-其他-socks5-39-106-1080"
       - "A-其他-socks5-39-106-1080x"
       - "A-其他-socks5-47-103-1080"
-      - "A-联通-http-114-246-8888"
-      - "A-联通-http-114-249-8888"
-      - "A-联通-http-114-249-8888x"
-      - "A-联通-http-222-128-8888"
-      - "A-联通-http-123-121-8888"
-      - "A-移动-http-211-95-45046"
-      - "A-其他-http-101-251-8080"
-      - "A-其他-http-62-234-3128"
-      - "B-其他-socks5-8-137-9080"
-      - "B-电信-socks5-120-133-44170"
-      - "B-电信-socks5-120-133-44226"
-      - "B-联通-socks5-120-133-44013"
-      - "B-联通-socks5-120-133-44034"
-      - "B-移动-socks5-221-176-1080"
-      - "B-电信-http-183-240-18080"
+      - "A-其他-http-47-104-21056"
+      - "B-电信-http-113-142-8088"
+      - "B-电信-http-58-214-8080"
+      - "B-联通-http-114-246-8888"
+      - "B-联通-http-114-246-8888x"
+      - "B-联通-http-222-128-8888"
+      - "B-其他-http-101-251-8080"
+      - "B-其他-http-118-31-80"
       - "B-其他-http-39-106-8080"
       - "B-其他-http-39-106-8080x"
       - "B-其他-http-47-103-8080"
@@ -164,24 +133,19 @@ proxy-groups:
     type: select
     proxies:
       - "自动"
+      - "A-电信-socks5-180-125-8989"
+      - "A-其他-socks5-114-55-1080"
       - "A-其他-socks5-39-106-1080"
       - "A-其他-socks5-39-106-1080x"
       - "A-其他-socks5-47-103-1080"
-      - "A-联通-http-114-246-8888"
-      - "A-联通-http-114-249-8888"
-      - "A-联通-http-114-249-8888x"
-      - "A-联通-http-222-128-8888"
-      - "A-联通-http-123-121-8888"
-      - "A-移动-http-211-95-45046"
-      - "A-其他-http-101-251-8080"
-      - "A-其他-http-62-234-3128"
-      - "B-其他-socks5-8-137-9080"
-      - "B-电信-socks5-120-133-44170"
-      - "B-电信-socks5-120-133-44226"
-      - "B-联通-socks5-120-133-44013"
-      - "B-联通-socks5-120-133-44034"
-      - "B-移动-socks5-221-176-1080"
-      - "B-电信-http-183-240-18080"
+      - "A-其他-http-47-104-21056"
+      - "B-电信-http-113-142-8088"
+      - "B-电信-http-58-214-8080"
+      - "B-联通-http-114-246-8888"
+      - "B-联通-http-114-246-8888x"
+      - "B-联通-http-222-128-8888"
+      - "B-其他-http-101-251-8080"
+      - "B-其他-http-118-31-80"
       - "B-其他-http-39-106-8080"
       - "B-其他-http-39-106-8080x"
       - "B-其他-http-47-103-8080"
