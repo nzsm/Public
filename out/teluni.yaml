@@ -1,7 +1,7 @@
 # ============================================================
 # 国内出口 · 电信+联通专用池（移动及其他运营商全部剔除）
 # 自动更新：GitHub Actions 每 3 小时重跑一次，只留真能走 https 的
-# 生成时间 2027-01-01 17:34:39，本轮测 2951 个，存活 4 个
+# 生成时间 2027-01-01 23:48:33，本轮测 2946 个，存活 0 个
 # 用法：导入 → 「出口」选「国内自动」
 # ============================================================
 
@@ -20,51 +20,19 @@ dns:
   fallback:
     - 223.6.6.6
 
-proxies:
-  - name: "联通-114.252.189.46"
-    type: http
-    server: 114.252.189.46
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.246.205.194"
-    type: http
-    server: 114.246.205.194
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.245.48.177"
-    type: http
-    server: 114.245.48.177
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.246.192.141"
-    type: http
-    server: 114.246.192.141
-    port: 8888
-    udp: true
-    skip-cert-verify: true
+proxies: []
 
 proxy-groups:
   - name: "国内自动"
     type: fallback
     url: "https://www.baidu.com/"
     interval: 60
-    proxies:
-      - "联通-114.252.189.46"
-      - "联通-114.246.205.194"
-      - "联通-114.245.48.177"
-      - "联通-114.246.192.141"
+    proxies: []
 
   - name: "出口"
     type: select
     proxies:
-      - "国内自动"
-      - "联通-114.252.189.46"
-      - "联通-114.246.205.194"
-      - "联通-114.245.48.177"
-      - "联通-114.246.192.141"
+      - 国内自动
       - DIRECT
 
 rules:
