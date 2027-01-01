@@ -1,7 +1,7 @@
 # ============================================================
 # 国内出口 · 电信+联通专用池（移动及其他运营商全部剔除）
 # 自动更新：GitHub Actions 每 3 小时重跑一次，只留真能走 https 的
-# 生成时间 2026-12-31 23:47:05，本轮测 2961 个，存活 8 个
+# 生成时间 2027-01-01 07:05:25，本轮测 2965 个，存活 3 个
 # 用法：导入 → 「出口」选「国内自动」
 # ============================================================
 
@@ -21,52 +21,22 @@ dns:
     - 223.6.6.6
 
 proxies:
+  - name: "联通-111.201.124.197"
+    type: http
+    server: 111.201.124.197
+    port: 8888
+    udp: true
+    skip-cert-verify: true
+  - name: "联通-114.246.197.167"
+    type: http
+    server: 114.246.197.167
+    port: 8888
+    udp: true
+    skip-cert-verify: true
   - name: "联通-114.245.48.177"
     type: http
     server: 114.245.48.177
     port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-123.121.73.146"
-    type: http
-    server: 123.121.73.146
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.249.210.141"
-    type: http
-    server: 114.249.210.141
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-124.128.149.84"
-    type: http
-    server: 124.128.149.84
-    port: 8090
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-111.199.234.107"
-    type: http
-    server: 111.199.234.107
-    port: 9000
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.246.197.148"
-    type: http
-    server: 114.246.197.148
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-114.252.14.172"
-    type: http
-    server: 114.252.14.172
-    port: 8888
-    udp: true
-    skip-cert-verify: true
-  - name: "联通-221.217.55.3"
-    type: http
-    server: 221.217.55.3
-    port: 9000
     udp: true
     skip-cert-verify: true
 
@@ -76,27 +46,17 @@ proxy-groups:
     url: "https://www.baidu.com/"
     interval: 60
     proxies:
+      - "联通-111.201.124.197"
+      - "联通-114.246.197.167"
       - "联通-114.245.48.177"
-      - "联通-123.121.73.146"
-      - "联通-114.249.210.141"
-      - "联通-124.128.149.84"
-      - "联通-111.199.234.107"
-      - "联通-114.246.197.148"
-      - "联通-114.252.14.172"
-      - "联通-221.217.55.3"
 
   - name: "出口"
     type: select
     proxies:
       - "国内自动"
+      - "联通-111.201.124.197"
+      - "联通-114.246.197.167"
       - "联通-114.245.48.177"
-      - "联通-123.121.73.146"
-      - "联通-114.249.210.141"
-      - "联通-124.128.149.84"
-      - "联通-111.199.234.107"
-      - "联通-114.246.197.148"
-      - "联通-114.252.14.172"
-      - "联通-221.217.55.3"
       - DIRECT
 
 rules:
